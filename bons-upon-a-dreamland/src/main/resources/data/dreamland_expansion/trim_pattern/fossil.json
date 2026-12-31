@@ -1,0 +1,7 @@
+{
+  "asset_id": "dreamland_expansion:fossil",
+  "description": {
+    "translate": "trim_pattern.dreamland_expansion.fossil"
+  },
+  "template_item": "dreamland_expansion:fossil_armor_trim_smithing_template"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:paper"
+    },
+    {
+      "item": "dreamland_expansion:hive_wax"
+    }
+  ],
+  "result": {
+    "item": "dreamland_expansion:comb_banner_pattern",
+    "count": 1
+  }
+}

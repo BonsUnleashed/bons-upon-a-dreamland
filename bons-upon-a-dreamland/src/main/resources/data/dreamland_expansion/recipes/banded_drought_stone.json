@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "DS",
+    "SD"
+  ],
+  "key": {
+    "D": {
+      "item": "dreamland:drought_soil"
+    },
+    "S": {
+      "item": "minecraft:sandstone"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:banded_drought_stone",
+    "count": 4
+  }
+}

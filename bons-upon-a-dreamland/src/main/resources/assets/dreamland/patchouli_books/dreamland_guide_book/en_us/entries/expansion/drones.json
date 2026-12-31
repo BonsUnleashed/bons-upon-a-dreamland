@@ -1,0 +1,16 @@
+{
+  "name": "Drones and Jellypots",
+  "icon": "dreamland:hive_jelly",
+  "category": "dreamland:expansion",
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(5)Hive Drones$() carry jelly from cluster to cluster. They mind their own business unless you antagonize the hive."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(5)Jellypots$() hang from the ceiling, so full of jelly that they glow. Use an empty hand on one to be given some; it fills again."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/fence_side",
+  "textures": {
+    "texture": "dreamland_expansion:block/gilded_planks"
+  }
+}

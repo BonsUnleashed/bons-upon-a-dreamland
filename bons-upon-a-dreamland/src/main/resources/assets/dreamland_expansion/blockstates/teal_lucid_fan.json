@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "dreamland_expansion:block/teal_lucid_fan"
+      },
+      {
+        "model": "dreamland_expansion:block/teal_lucid_fan_1"
+      },
+      {
+        "model": "dreamland_expansion:block/teal_lucid_fan_2"
+      },
+      {
+        "model": "dreamland_expansion:block/teal_lucid_fan_3"
+      },
+      {
+        "model": "dreamland_expansion:block/teal_lucid_fan_4"
+      }
+    ]
+  }
+}

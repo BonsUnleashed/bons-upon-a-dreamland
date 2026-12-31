@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "dreamland_expansion:nacre"
+  },
+  "result": "dreamland_expansion:nacre_slab",
+  "count": 2
+}

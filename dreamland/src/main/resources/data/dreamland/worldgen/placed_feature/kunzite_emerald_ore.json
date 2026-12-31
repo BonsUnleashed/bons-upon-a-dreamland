@@ -1,0 +1,27 @@
+{
+  "feature": "dreamland:kunzite_emerald_ore",
+  "placement": [
+    {
+      "count": 100,
+      "type": "minecraft:count"
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "height": {
+        "max_inclusive": {
+          "absolute": 480
+        },
+        "min_inclusive": {
+          "absolute": -16
+        },
+        "type": "minecraft:trapezoid"
+      },
+      "type": "minecraft:height_range"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

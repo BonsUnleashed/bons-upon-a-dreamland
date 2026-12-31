@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "B B",
+    "TPT"
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:bone"
+    },
+    "T": {
+      "item": "dreamland:tar_mud"
+    },
+    "P": {
+      "item": "dreamland:packed_tar_mud"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:ancient_nest",
+    "count": 1
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "blowing=false": {
+      "model": "dreamland_expansion:block/spore_vent"
+    },
+    "blowing=true": {
+      "model": "dreamland_expansion:block/spore_vent_blowing"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SGS",
+    "GTG",
+    "SGS"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:sand"
+    },
+    "G": {
+      "item": "minecraft:gravel"
+    },
+    "T": {
+      "item": "dreamland:tar_bucket"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:tar_asphalt",
+    "count": 8
+  }
+}

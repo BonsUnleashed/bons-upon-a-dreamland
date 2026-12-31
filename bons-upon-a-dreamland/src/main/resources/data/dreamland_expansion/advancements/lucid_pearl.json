@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "dreamland_expansion:lucid_pearl"
+    },
+    "title": {
+      "translate": "advancement.dreamland_expansion.lucid_pearl.title"
+    },
+    "description": {
+      "translate": "advancement.dreamland_expansion.lucid_pearl.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "have": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "dreamland_expansion:lucid_pearl"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "dreamland_expansion:new_dreams"
+}

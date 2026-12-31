@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "dreamland_expansion:block/rimed_plum_sapling"
+  }
+}

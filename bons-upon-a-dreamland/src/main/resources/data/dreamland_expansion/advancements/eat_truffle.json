@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "item": "dreamland_expansion:avarice_truffle"
+    },
+    "title": {
+      "translate": "advancement.dreamland_expansion.eat_truffle.title"
+    },
+    "description": {
+      "translate": "advancement.dreamland_expansion.eat_truffle.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "eat": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "dreamland_expansion:avarice_truffle"
+          ]
+        }
+      }
+    }
+  },
+  "parent": "dreamland_expansion:feed_avarishroom"
+}

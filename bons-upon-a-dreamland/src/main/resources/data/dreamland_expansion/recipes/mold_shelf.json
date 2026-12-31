@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "MMM"
+  ],
+  "key": {
+    "M": {
+      "item": "dreamland:white_mold"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:mold_shelf",
+    "count": 3
+  }
+}

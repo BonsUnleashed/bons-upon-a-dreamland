@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PP"
+  ],
+  "key": {
+    "P": {
+      "item": "dreamland_expansion:gilded_planks"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:gilded_pressure_plate",
+    "count": 1
+  }
+}

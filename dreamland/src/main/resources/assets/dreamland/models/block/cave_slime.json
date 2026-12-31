@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/cross",
+  "ambientocclusion": false,
+  "render_type": "translucent",
+  "shade": false,
+  "textures": {
+    "cross": "dreamland:block/cave_slime"
+  }
+}

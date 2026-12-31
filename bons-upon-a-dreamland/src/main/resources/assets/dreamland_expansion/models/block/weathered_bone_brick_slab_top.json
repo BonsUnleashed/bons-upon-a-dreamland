@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "dreamland_expansion:block/weathered_bone_bricks",
+    "top": "dreamland_expansion:block/weathered_bone_bricks",
+    "side": "dreamland_expansion:block/weathered_bone_bricks"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "dreamland_expansion:block/weeping_plum_sapling"
+  },
+  "render_type": "minecraft:cutout"
+}

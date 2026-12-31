@@ -1,0 +1,46 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+issueTrackerURL="https://github.com/BonsUnleashed/bons-upon-a-dreamland/issues"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+displayURL="https://github.com/BonsUnleashed/bons-upon-a-dreamland"
+logoFile="dreamland_logo.png"
+credits="Original mod by dragoni7. Artwork contributions: oniyannasama. Minecraft 1.20.1 port by BonsUnleashed, from Dreamland 1.2.0.6 (LGPL-3.0)."
+authors="dragoni7 (port to 1.20.1: BonsUnleashed)"
+description='''
+Enhances your Overworld exploration experience with the addition of a few fantasy inspired biomes!
+
+Unofficial Minecraft 1.20.1 port of dragoni7's Dreamland 1.2.0.6 for Minecraft 1.19.2, under the same LGPL-3.0 license.
+'''
+
+[[dependencies.${mod_id}]]
+    modId="forge"
+    mandatory=true
+    versionRange="${forge_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="terrablender"
+    mandatory=true
+    versionRange="[3.0.1,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="geckolib"
+    mandatory=true
+    versionRange="[4.2,)"
+    ordering="AFTER"
+    side="BOTH"

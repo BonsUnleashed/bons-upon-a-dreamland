@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "side": "dreamland_expansion:block/weathered_bone",
+    "end": "dreamland_expansion:block/weathered_bone_top"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Good Company",
+  "icon": "dreamland_expansion:frost_flower",
+  "category": "dreamland:expansion",
+  "sortnum": 45,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Most of the animals out here will eat from your hand, if it is the right thing. It heals them; two that have been fed may have a young one. The young keep close to a parent, run about, and grow up in a day."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(5)Moldmane$(): spore puffs, mushrooms.$(br)$(5)Stiltwalker$(): glow berries.$(br)$(5)Gemfowl$(): seeds, plums.$(br)$(5)Mirehorn$(): carrots, cave carrots.$(br)$(5)Dawnhart$(): frost flowers, sweet berries.$(br)$(5)Flurry$(): seeds, sweet berries.$(br)$(5)Gildcrab$(): an avarice truffle.$(br)$(5)Silkfin$(): silk kelp, seagrass."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "They have friends of their own, too. $(5)Bonepickers$() ride on Mirehorns and pick at the tar. $(5)Flurries$() settle on a Dawnhart that is lying down. Stand still with a flower in your hand and a $(5)Glasswing$() may land on it."
+    }
+  ]
+}

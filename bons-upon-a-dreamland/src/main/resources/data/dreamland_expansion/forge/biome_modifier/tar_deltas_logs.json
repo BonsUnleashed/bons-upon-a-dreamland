@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_features",
+  "biomes": "dreamland:tar_deltas",
+  "features": [
+    "dreamland_expansion:fallen_petrified_log"
+  ],
+  "step": "vegetal_decoration"
+}

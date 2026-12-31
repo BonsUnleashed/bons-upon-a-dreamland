@@ -1,0 +1,9 @@
+{
+  "feature": "dreamland_expansion:fringe_toxic",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 1
+    }
+  ]
+}

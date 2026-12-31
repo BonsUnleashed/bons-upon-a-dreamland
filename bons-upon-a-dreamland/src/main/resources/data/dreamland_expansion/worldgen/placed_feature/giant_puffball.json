@@ -1,0 +1,23 @@
+{
+  "feature": "dreamland_expansion:giant_puffball",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 5
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "MOTION_BLOCKING_NO_LEAVES"
+    },
+    {
+      "type": "dreamland_expansion:avoid_structures",
+      "margin": 8
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

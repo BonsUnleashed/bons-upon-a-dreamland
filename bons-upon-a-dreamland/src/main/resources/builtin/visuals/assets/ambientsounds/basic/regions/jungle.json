@@ -1,0 +1,7 @@
+{
+  "name": "jungle",
+  "stack": "add",
+  "bad-biomes": [
+    "toxic_jungle"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "dreamland_expansion:silk_kelp"
+    },
+    {
+      "item": "dreamland_expansion:silk_kelp"
+    },
+    {
+      "item": "dreamland_expansion:cooked_glimmerfin"
+    },
+    {
+      "item": "minecraft:bread"
+    }
+  ],
+  "result": {
+    "item": "dreamland_expansion:silk_roll",
+    "count": 2
+  }
+}

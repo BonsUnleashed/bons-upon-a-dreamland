@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "item": "dreamland_expansion:plum"
+    },
+    "title": {
+      "translate": "advancement.dreamland_expansion.pick_plums.title"
+    },
+    "description": {
+      "translate": "advancement.dreamland_expansion.pick_plums.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "a": {
+      "trigger": "dreamland_expansion:action",
+      "conditions": {
+        "action": "pick_plums"
+      }
+    }
+  },
+  "parent": "dreamland_expansion:tame_bumble_beast"
+}

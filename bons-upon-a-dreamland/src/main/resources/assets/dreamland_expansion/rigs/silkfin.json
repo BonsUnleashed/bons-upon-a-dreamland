@@ -1,0 +1,205 @@
+{
+ "scale": 1.0,
+ "translucent": true,
+ "glow": true,
+ "variants": 3,
+ "walk_speed": 0.0,
+ "run_speed": 0.0,
+ "lids": [
+  "lid_left",
+  "lid_right"
+ ],
+ "chains": [
+  {
+   "bones": [
+    "tail_1",
+    "tail_2",
+    "tail_3",
+    "tail_4",
+    "tail_5"
+   ],
+   "axis": "y",
+   "drag": 0.7
+  },
+  {
+   "bones": [
+    "fin_a_1_r",
+    "fin_a_2_r",
+    "fin_a_3_r"
+   ],
+   "axis": "z",
+   "drag": -0.5
+  },
+  {
+   "bones": [
+    "fin_a_1_l",
+    "fin_a_2_l",
+    "fin_a_3_l"
+   ],
+   "axis": "z",
+   "drag": -0.5
+  },
+  {
+   "bones": [
+    "fin_b_1_r",
+    "fin_b_2_r",
+    "fin_b_3_r"
+   ],
+   "axis": "z",
+   "drag": -0.6
+  },
+  {
+   "bones": [
+    "fin_b_1_l",
+    "fin_b_2_l",
+    "fin_b_3_l"
+   ],
+   "axis": "z",
+   "drag": -0.6
+  },
+  {
+   "bones": [
+    "fin_c_1_r",
+    "fin_c_2_r"
+   ],
+   "axis": "z",
+   "drag": -0.45
+  },
+  {
+   "bones": [
+    "fin_c_1_l",
+    "fin_c_2_l"
+   ],
+   "axis": "z",
+   "drag": -0.45
+  },
+  {
+   "bones": [
+    "fin_d_1_r",
+    "fin_d_2_r"
+   ],
+   "axis": "z",
+   "drag": -0.45
+  },
+  {
+   "bones": [
+    "fin_d_1_l",
+    "fin_d_2_l"
+   ],
+   "axis": "z",
+   "drag": -0.45
+  },
+  {
+   "bones": [
+    "fin_f_1_r",
+    "fin_f_2_r"
+   ],
+   "axis": "z",
+   "drag": -0.4
+  },
+  {
+   "bones": [
+    "fin_f_1_l",
+    "fin_f_2_l"
+   ],
+   "axis": "z",
+   "drag": -0.4
+  },
+  {
+   "bones": [
+    "fin_i_1_r",
+    "fin_i_2_r"
+   ],
+   "axis": "z",
+   "drag": 0.5
+  },
+  {
+   "bones": [
+    "fin_i_1_l",
+    "fin_i_2_l"
+   ],
+   "axis": "z",
+   "drag": 0.5
+  },
+  {
+   "bones": [
+    "fin_j_1_r",
+    "fin_j_2_r",
+    "fin_j_3_r"
+   ],
+   "axis": "z",
+   "drag": 0.6
+  },
+  {
+   "bones": [
+    "fin_j_1_l",
+    "fin_j_2_l",
+    "fin_j_3_l"
+   ],
+   "axis": "z",
+   "drag": 0.6
+  },
+  {
+   "bones": [
+    "fin_e_1",
+    "fin_e_2"
+   ],
+   "axis": "z",
+   "drag": -0.45
+  },
+  {
+   "bones": [
+    "fin_k_1",
+    "fin_k_2"
+   ],
+   "axis": "z",
+   "drag": 0.45
+  }
+ ],
+ "seats": [],
+ "clips": {
+  "death": 2.6,
+  "fast_swim": 2.0,
+  "hurt": 0.45,
+  "idle": 9.0,
+  "idle_alert": 4.0,
+  "idle_quirk": 3.8,
+  "idle_rest": 8.0,
+  "special": 3.0,
+  "swim": 6.4
+ },
+ "breath": {
+  "rate": 14,
+  "bones": [
+   {
+    "bone": "chest",
+    "rot": [
+     1.6,
+     0,
+     0
+    ],
+    "pos": [
+     0,
+     0.15,
+     0
+    ]
+   },
+   {
+    "bone": "neck_1",
+    "rot": [
+     -1.2,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": "hip",
+    "rot": [
+     -1.0,
+     0,
+     0
+    ]
+   }
+  ]
+ }
+}

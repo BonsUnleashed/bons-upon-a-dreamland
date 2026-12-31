@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " C ",
+    "PDP",
+    "BBB"
+  ],
+  "key": {
+    "C": {
+      "item": "dreamland:crystalized_purity"
+    },
+    "P": {
+      "item": "dreamland:pure_stone"
+    },
+    "D": {
+      "item": "dreamland:purified_dust"
+    },
+    "B": {
+      "item": "dreamland_expansion:pure_stone_bricks"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:purity_ward",
+    "count": 1
+  }
+}

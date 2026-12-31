@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "dreamland_expansion:block/gilded_pressure_plate"
+    },
+    "powered=true": {
+      "model": "dreamland_expansion:block/gilded_pressure_plate_down"
+    }
+  }
+}

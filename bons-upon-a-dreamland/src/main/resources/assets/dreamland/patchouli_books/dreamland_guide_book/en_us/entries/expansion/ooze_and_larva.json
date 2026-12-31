@@ -1,0 +1,16 @@
+{
+  "name": "Oozes and Larvae",
+  "icon": "dreamland:spawn_egg_ooze",
+  "category": "dreamland:expansion",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Oozes swallow items that drift close and give them back when they die. Sometimes you can see what they hold through the tar."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Larvae tend the Hive Weavers: now and then a visit grows a weaver by one level, as hive jelly would."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "dreamland:block/packed_tar_mud",
+    "top": "dreamland:block/packed_tar_mud",
+    "side": "dreamland:block/packed_tar_mud"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "asset_name": "dlx_pearl",
+  "description": {
+    "color": "#e6cfe6",
+    "translate": "trim_material.dreamland_expansion.pearl"
+  },
+  "ingredient": "dreamland_expansion:lucid_pearl",
+  "item_model_index": 0.04
+}

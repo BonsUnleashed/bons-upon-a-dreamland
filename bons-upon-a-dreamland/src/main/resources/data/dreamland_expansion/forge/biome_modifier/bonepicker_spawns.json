@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "dreamland:tar_deltas",
+  "spawners": {
+    "type": "dreamland_expansion:bonepicker",
+    "weight": 14,
+    "minCount": 2,
+    "maxCount": 3
+  }
+}

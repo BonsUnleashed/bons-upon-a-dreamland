@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "dreamland:block/dried_tar",
+    "top": "dreamland:block/dried_tar",
+    "side": "dreamland:block/dried_tar"
+  }
+}

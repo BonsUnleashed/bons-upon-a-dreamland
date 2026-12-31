@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": "dreamland:hive",
+  "features": [
+    "dreamland_expansion:hive_column",
+    "dreamland_expansion:cave_carrot_patch_hive",
+    "dreamland_expansion:deep_soil_patch_hive"
+  ],
+  "step": "underground_decoration"
+}

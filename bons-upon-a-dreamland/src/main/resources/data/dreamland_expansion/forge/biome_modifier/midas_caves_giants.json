@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": "dreamland:midas_caves",
+  "features": [
+    "dreamland_expansion:kunzite_giant",
+    "dreamland_expansion:gilded_tree"
+  ],
+  "step": "underground_decoration"
+}

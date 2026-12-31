@@ -1,0 +1,23 @@
+{
+  "name": "Trinkets",
+  "icon": "dreamland_expansion:opal_pendant",
+  "category": "dreamland:expansion",
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "dreamland_expansion:opal_pendant",
+      "text": "A wearable Opal Potion Diffuser: shares your good effects with players and pets near you. Absorption and Health Boost stay yours."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "dreamland_expansion:spore_sachet",
+      "text": "Purified dust in a sachet: Decay wears off three times as fast."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "dreamland_expansion:midas_ring",
+      "text": "Midashroom spores in a gold band: a crop near you grows a stage every ten seconds."
+    }
+  ]
+}

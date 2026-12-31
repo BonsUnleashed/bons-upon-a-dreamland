@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "dreamland_expansion:block/gilded_log"
+    },
+    "axis=z": {
+      "model": "dreamland_expansion:block/gilded_log_horizontal",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "dreamland_expansion:block/gilded_log_horizontal",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

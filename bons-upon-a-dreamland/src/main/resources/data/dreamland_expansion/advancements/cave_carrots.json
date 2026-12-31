@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "dreamland_expansion:cave_carrot"
+    },
+    "title": {
+      "translate": "advancement.dreamland_expansion.cave_carrots.title"
+    },
+    "description": {
+      "translate": "advancement.dreamland_expansion.cave_carrots.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "plant": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "dreamland_expansion:cave_carrots"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "dreamland_expansion:root"
+}

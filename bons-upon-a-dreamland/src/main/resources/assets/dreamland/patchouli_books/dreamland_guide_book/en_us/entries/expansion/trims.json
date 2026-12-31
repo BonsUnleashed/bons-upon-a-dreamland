@@ -1,0 +1,16 @@
+{
+  "name": "Finery",
+  "icon": "dreamland_expansion:laurel_armor_trim_smithing_template",
+  "category": "dreamland:expansion",
+  "sortnum": 50,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Three patterns for armour have come out of the large places: $(5)Comb$() from the Brood Cathedral, $(5)Laurel$() from the Golden Court, and $(5)Fossil$() from inside the Leviathan's skull."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Opal, kunzite points, necrathene and lucid pearls can be worked into any trim."
+    }
+  ]
+}

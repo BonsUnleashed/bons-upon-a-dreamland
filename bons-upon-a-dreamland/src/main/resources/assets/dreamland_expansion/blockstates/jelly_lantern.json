@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "dreamland_expansion:block/jelly_lantern"
+    },
+    "hanging=true": {
+      "model": "dreamland_expansion:block/jelly_lantern_hanging"
+    }
+  }
+}

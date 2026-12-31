@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "minecraft:desert"
+  ],
+  "features": [
+    "dreamland_expansion:fringe_tar"
+  ],
+  "step": "top_layer_modification"
+}

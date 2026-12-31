@@ -1,0 +1,81 @@
+{
+  "type": "minecraft:archaeology",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "dreamland_expansion:spore_pottery_sherd",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dreamland_expansion:larva_pottery_sherd",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dreamland_expansion:opal_pottery_sherd",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dreamland:ancient_egg",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dreamland_expansion:necrathene_nugget",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:bone",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dreamland:fossilized_egg",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dreamland_expansion:petrified_log",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dreamland:opal",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dreamland:raw_necrathene",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

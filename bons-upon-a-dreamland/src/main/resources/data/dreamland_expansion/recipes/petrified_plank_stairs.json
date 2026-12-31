@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "B  ",
+    "BB ",
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "dreamland_expansion:petrified_planks"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:petrified_plank_stairs",
+    "count": 4
+  }
+}

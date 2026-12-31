@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "item": "dreamland_expansion:opal_flake"
+    },
+    "title": {
+      "translate": "advancement.dreamland_expansion.brush_opal_shell.title"
+    },
+    "description": {
+      "translate": "advancement.dreamland_expansion.brush_opal_shell.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "a": {
+      "trigger": "dreamland_expansion:action",
+      "conditions": {
+        "action": "brush_opal_shell"
+      }
+    }
+  },
+  "parent": "dreamland_expansion:root"
+}

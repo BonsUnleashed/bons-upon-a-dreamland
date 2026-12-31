@@ -1,0 +1,24 @@
+{
+  "name": "Landmarks",
+  "icon": "minecraft:filled_map",
+  "category": "dreamland:expansion",
+  "sortnum": 14,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(5)The Breathers' Camp$(): where the breather makers sat out the spores of the Toxic Jungle."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(5)The Fossil Dig$(): an abandoned excavation at the edge of the Tar Deltas, and the refinery that boiled the tar."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(5)The Opal Observatory$(): a tower of the Jeweled Forest built to watch the colours turn."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(5)The Hive Heart$(): the brood chamber deep in the Hive. $(5)The Gilded Vault$(): what greed left behind in the Midas Caves."
+    }
+  ]
+}

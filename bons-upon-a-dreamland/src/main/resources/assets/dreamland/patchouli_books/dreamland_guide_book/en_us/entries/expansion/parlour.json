@@ -1,0 +1,26 @@
+{
+  "name": "Kitchen and Parlour",
+  "icon": "dreamland_expansion:plum_pie",
+  "category": "dreamland:expansion",
+  "sortnum": 49,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "dreamland_expansion:plum_pie",
+      "text": "Plum pie, plum sorbet, cave carrots roasted or as a soup, truffle toast. The soup is good for three minutes of seeing in the dark; the sorbet keeps the heat of a fire off."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Small plants of all these countries grow in flower pots. The weeping plum, the rimed plum birch and the golden tree have saplings of their own, sometimes among their leaves. The golden one needs no light, and its wood does not burn."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "dreamland_expansion:plume_banner_pattern",
+      "text": "Paper and a keepsake make a banner pattern: an antler, a gem feather, a pearl, hive wax or a Mirehorn's horn."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Among the paintings there are now ten of these countries."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "feature": "dreamland_expansion:rime_grass",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 2
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "MOTION_BLOCKING_NO_LEAVES"
+    },
+    {
+      "type": "dreamland_expansion:avoid_structures",
+      "margin": 2
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

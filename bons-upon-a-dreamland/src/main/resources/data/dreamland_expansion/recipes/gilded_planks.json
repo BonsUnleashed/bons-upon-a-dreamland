@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "dreamland_expansion:gilded_log"
+    }
+  ],
+  "result": {
+    "item": "dreamland_expansion:gilded_planks",
+    "count": 4
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "feature": "dreamland_expansion:silk_kelp",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 3
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "OCEAN_FLOOR"
+    },
+    {
+      "type": "dreamland_expansion:avoid_structures",
+      "margin": 4
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

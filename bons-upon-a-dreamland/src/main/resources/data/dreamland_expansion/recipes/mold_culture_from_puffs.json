@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "item": "dreamland:spore_puff"
+    },
+    {
+      "item": "dreamland:spore_puff"
+    },
+    {
+      "item": "minecraft:bone_meal"
+    }
+  ],
+  "result": {
+    "item": "dreamland_expansion:mold_culture",
+    "count": 1
+  }
+}

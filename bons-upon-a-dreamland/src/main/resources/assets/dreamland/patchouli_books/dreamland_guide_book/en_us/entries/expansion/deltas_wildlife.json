@@ -1,0 +1,21 @@
+{
+  "name": "Mirehorns and Bonepickers",
+  "icon": "dreamland_expansion:mirehorn_horn",
+  "category": "dreamland:expansion",
+  "sortnum": 18,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The $(5)Mirehorn$() wallows in tar against the flies and shakes it off again. It leaves you alone. Hurt it and it will charge, and so will the others."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(5)Bonepickers$() circle over old bones and fly up when you come close."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "dreamland_expansion:mirehorn_horn",
+      "text": "A Mirehorn's horn, stopped with gold. It carries far."
+    }
+  ]
+}

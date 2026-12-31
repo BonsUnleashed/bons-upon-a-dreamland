@@ -1,0 +1,9 @@
+{
+  "asset_name": "dlx_necrathene",
+  "description": {
+    "color": "#6f5cf0",
+    "translate": "trim_material.dreamland_expansion.necrathene"
+  },
+  "ingredient": "dreamland:necrathene_ingot",
+  "item_model_index": 0.03
+}

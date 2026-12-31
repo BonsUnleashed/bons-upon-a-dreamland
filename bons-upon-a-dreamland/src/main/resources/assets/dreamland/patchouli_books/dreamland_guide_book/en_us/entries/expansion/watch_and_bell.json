@@ -1,0 +1,26 @@
+{
+  "name": "The Watch and the Bell",
+  "icon": "dreamland_expansion:dawn_lantern",
+  "category": "dreamland:expansion",
+  "sortnum": 46,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(5)The Dawn Watch$(): a hut for one in the $(5)Dawnic Frostfield$(), snowed in on its windward side. Whoever lived there got up early."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(5)The Diver's Bell$(): still standing on the floor of the $(5)Lucid Reef$(), and still dry inside. Swim under the rim and come up through the floor."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "dreamland_expansion:telescope",
+      "text": "A spyglass on three legs. One stands on the deck of the hut, another under the dome of the $(5)Opal Observatory$(). Hold the use key to look through it."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "dreamland_expansion:dawn_pottery_sherd",
+      "text": "Two more pictures for pots: the stag's antlers from the hut, the open shell from the bell."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "dreamland:necrathene_ingot"
+    }
+  ],
+  "result": {
+    "item": "dreamland_expansion:necrathene_nugget",
+    "count": 9
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "dreamland:block/fancy_leaves",
+  "render_type": "cutout",
+  "textures": {
+    "all": "dreamland:block/plum_birch_leaves",
+    "cross": "dreamland:block/plum_birch_leaves_cross",
+    "particle": "dreamland:block/plum_birch_leaves"
+  }
+}

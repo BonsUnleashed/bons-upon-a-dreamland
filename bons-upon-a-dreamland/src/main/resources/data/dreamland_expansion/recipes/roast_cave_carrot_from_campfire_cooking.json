@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "ingredient": {
+    "item": "dreamland_expansion:cave_carrot"
+  },
+  "result": "dreamland_expansion:roast_cave_carrot",
+  "experience": 0.35,
+  "cookingtime": 600
+}

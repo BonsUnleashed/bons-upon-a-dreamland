@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "egg=false": {
+      "model": "dreamland_expansion:block/ancient_nest"
+    },
+    "egg=true": {
+      "model": "dreamland_expansion:block/ancient_nest"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_jungle",
+  "features": [
+    "dreamland_expansion:fringe_toxic"
+  ],
+  "step": "top_layer_modification"
+}

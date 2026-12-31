@@ -1,0 +1,21 @@
+{
+  "name": "The Queen",
+  "icon": "dreamland_expansion:royal_jelly",
+  "category": "dreamland:expansion",
+  "sortnum": 21,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "She lives in the $(5)Brood Cathedral$(), and there is only one. She will not harm you if you do not harm her or hers. Hurt her and she calls the hive."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Bring her hive jelly. She may give you $(5)royal jelly$() for it."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "dreamland_expansion:hive_wax",
+      "text": "The pale wax that holds her hall up. Made from hive blocks and hive jelly; stairs, slabs and walls too."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "display": {
+    "icon": {
+      "item": "dreamland_expansion:opal_pottery_sherd"
+    },
+    "title": {
+      "translate": "advancement.dreamland_expansion.sherds.title"
+    },
+    "description": {
+      "translate": "advancement.dreamland_expansion.sherds.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "spore": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "dreamland_expansion:spore_pottery_sherd"
+            ]
+          }
+        ]
+      }
+    },
+    "larva": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "dreamland_expansion:larva_pottery_sherd"
+            ]
+          }
+        ]
+      }
+    },
+    "opal": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "dreamland_expansion:opal_pottery_sherd"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "dreamland_expansion:brush_tar_mud"
+}

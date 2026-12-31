@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "tip=false": {
+      "model": "dreamland_expansion:block/rime_curtain"
+    },
+    "tip=true": {
+      "model": "dreamland_expansion:block/rime_curtain_tip"
+    }
+  }
+}

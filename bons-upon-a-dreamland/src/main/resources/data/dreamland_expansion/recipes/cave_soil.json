@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "DD",
+    "GD"
+  ],
+  "key": {
+    "D": {
+      "item": "minecraft:coarse_dirt"
+    },
+    "G": {
+      "item": "minecraft:glow_lichen"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:cave_soil",
+    "count": 4
+  }
+}

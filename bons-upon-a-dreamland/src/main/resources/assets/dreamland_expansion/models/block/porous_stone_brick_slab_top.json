@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "dreamland_expansion:block/porous_stone_bricks",
+    "top": "dreamland_expansion:block/porous_stone_bricks",
+    "side": "dreamland_expansion:block/porous_stone_bricks"
+  }
+}

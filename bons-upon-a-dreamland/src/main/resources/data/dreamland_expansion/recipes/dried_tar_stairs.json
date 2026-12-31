@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "B  ",
+    "BB ",
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "dreamland:dried_tar"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:dried_tar_stairs",
+    "count": 4
+  }
+}

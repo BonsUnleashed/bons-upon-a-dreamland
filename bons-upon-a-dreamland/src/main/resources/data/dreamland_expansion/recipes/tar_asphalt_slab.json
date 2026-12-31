@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "dreamland_expansion:tar_asphalt"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:tar_asphalt_slab",
+    "count": 6
+  }
+}

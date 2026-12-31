@@ -1,0 +1,38 @@
+{
+ "scale": 1.0,
+ "translucent": false,
+ "glow": true,
+ "variants": 3,
+ "walk_speed": 1.1268,
+ "run_speed": 5.5704,
+ "lids": [
+  "lid_left",
+  "lid_right"
+ ],
+ "chains": [
+  {
+   "bones": [
+    "tail_1",
+    "tail_2",
+    "tail_3"
+   ],
+   "axis": "y",
+   "drag": 0.35
+  }
+ ],
+ "seats": [],
+ "clips": {
+  "attack": 0.9,
+  "awaken": 2.6,
+  "death": 2.6,
+  "hurt": 0.45,
+  "idle": 8.0,
+  "idle_alert": 4.0,
+  "idle_quirk": 4.4,
+  "run": 0.66,
+  "settle": 2.2,
+  "special": 2.4,
+  "statue": 6.0,
+  "walk": 1.3
+ }
+}

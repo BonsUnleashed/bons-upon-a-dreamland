@@ -1,0 +1,22 @@
+{
+  "name": "The Hive's Favour",
+  "icon": "dreamland_expansion:royal_jelly",
+  "category": "dreamland:expansion",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "dreamland_expansion:hive_smoker",
+      "text": "A puff of smoke calms the larvae in front of you and gives a minute of Hive Calm: breaking hive blocks does not antagonize them."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "dreamland_expansion:royal_jelly_cell",
+      "text": "Brood cells of the Hive Heart. Bottle the royal jelly; a cell refills while larvae live nearby."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Right-click royal jelly onto a $(5)Larva Symbiote$() to feed it. Level one: hive sight in the Hive. Two: hive kin, larvae will not be turned against you. Three: brood call, a second, stronger larva answers when you are hit."
+    }
+  ]
+}

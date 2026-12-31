@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "dreamland_expansion:dried_tar_bricks"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:dried_tar_brick_slab",
+    "count": 6
+  }
+}

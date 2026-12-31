@@ -1,0 +1,13 @@
+{
+  "name": "Mold Culture",
+  "icon": "dreamland_expansion:mold_culture",
+  "category": "dreamland:expansion",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "dreamland_expansion:mold_culture",
+      "text": "For those who want mold: use it on soil, grass, logs, leaves or crops to start white mold (black mold while sneaking). The mold then spreads by its own rules. It will not take inside a Purity Ward."
+    }
+  ]
+}

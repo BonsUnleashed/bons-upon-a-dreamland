@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "dreamland_expansion:fossil_dig",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 12,
+    "separation": 5,
+    "salt": 71512302,
+    "exclusion_zone": {
+      "other_set": "minecraft:villages",
+      "chunk_count": 3
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:bread"
+    },
+    {
+      "item": "minecraft:bread"
+    },
+    {
+      "item": "minecraft:bread"
+    },
+    {
+      "item": "dreamland_expansion:avarice_truffle"
+    }
+  ],
+  "result": {
+    "item": "dreamland_expansion:truffle_toast",
+    "count": 3
+  }
+}

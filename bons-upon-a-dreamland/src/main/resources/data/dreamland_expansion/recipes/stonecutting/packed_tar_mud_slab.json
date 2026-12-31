@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "dreamland:packed_tar_mud"
+  },
+  "result": "dreamland_expansion:packed_tar_mud_slab",
+  "count": 2
+}

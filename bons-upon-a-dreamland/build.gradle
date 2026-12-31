@@ -1,0 +1,126 @@
+plugins {
+    id 'eclipse'
+    id 'idea'
+    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
+    id 'org.spongepowered.mixin' version '0.7.+'
+}
+
+mixin {
+    add sourceSets.main, 'dreamland_expansion.refmap.json'
+    config 'dreamland_expansion.mixins.json'
+}
+
+version = mod_version
+group = mod_group_id
+
+base {
+    archivesName = "${mod_id}-${minecraft_version}"
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+// Test fixture (src/qa, mod id dlqa): its own jar for the rigs, never part of the release jar.
+sourceSets {
+    qa {
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+    }
+}
+
+minecraft {
+    mappings channel: mapping_channel, version: mapping_version
+    copyIdeResources = true
+    runs {
+        configureEach {
+            workingDirectory project.file('run')
+            mods {
+                "${mod_id}" {
+                    source sourceSets.main
+                }
+            }
+        }
+        server {
+            args '--nogui'
+        }
+    }
+}
+
+repositories {
+    flatDir { dirs 'libs' }
+    maven {
+        name = 'GeckoLib'
+        url = 'https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/'
+        content { includeGroup('software.bernie.geckolib') }
+    }
+    maven {
+        name = 'Curios'
+        url = 'https://maven.theillusivec4.top/'
+        content { includeGroup('top.theillusivec4.curios') }
+    }
+}
+
+dependencies {
+    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
+
+    // Our 1.20.1 port of dragoni7's Dreamland (built in projects/dreamland_port_20261006, copied to libs/).
+    implementation fg.deobf("blank:Dreamland-forge-${minecraft_version}:${dreamland_version}")
+    implementation fg.deobf("software.bernie.geckolib:geckolib-forge-${minecraft_version}:${geckolib_version}")
+
+    // The two new biomes: surface rules, and a region of their own where the pack's rare_biomes is absent (Dreamland itself needs TerraBlender too).
+    implementation fg.deobf("blank:TerraBlender-forge-${minecraft_version}:${terrablender_version}")
+
+    // Optional: trinkets are Curios items when Curios is installed.
+    compileOnly fg.deobf("top.theillusivec4.curios:curios-forge:${curios_version}:api")
+    // only for the notes of compat/JeiNotes: JEI itself is never required (jar copied from the pack)
+    compileOnly fg.deobf("blank:jei-1.20.1-forge:15.71.0.224")
+    // the same for compat/JadeTimes
+    compileOnly fg.deobf("blank:Jade-1.20.1-forge:11.13.3")
+
+    annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
+}
+
+tasks.named('processResources', ProcessResources).configure {
+    var replaceProperties = [
+            minecraft_version: minecraft_version, minecraft_version_range: minecraft_version_range,
+            forge_version: forge_version, forge_version_range: forge_version_range,
+            loader_version_range: loader_version_range,
+            mod_id: mod_id, mod_name: mod_name, mod_license: mod_license, mod_version: mod_version,
+            dreamland_version: dreamland_version, geckolib_version: geckolib_version
+    ]
+    inputs.properties replaceProperties
+    filesMatching(['META-INF/mods.toml', 'pack.mcmeta']) {
+        expand replaceProperties + [project: project]
+    }
+}
+
+tasks.named('jar', Jar).configure {
+    manifest {
+        attributes([
+                'Specification-Title'     : mod_id,
+                'Specification-Vendor'    : 'BonsUnleashed',
+                'Specification-Version'   : '1',
+                'Implementation-Title'    : project.name,
+                'Implementation-Version'  : project.jar.archiveVersion,
+                'Implementation-Vendor'   : 'BonsUnleashed',
+                'Implementation-Timestamp': new Date().format("yyyy-MM-dd'T'HH:mm:ssZ"),
+                'MixinConfigs'            : 'dreamland_expansion.mixins.json'
+        ])
+    }
+    finalizedBy 'reobfJar'
+}
+
+tasks.register('qaJar', Jar) {
+    from sourceSets.qa.output
+    archiveBaseName = 'dlqa'
+    archiveVersion = '1'
+    finalizedBy 'reobfQaJar'
+}
+reobf {
+    qaJar {
+        libraries.from(sourceSets.main.compileClasspath, sourceSets.main.output)
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.compilerArgs += ['-Xmaxerrs', '2000']
+}

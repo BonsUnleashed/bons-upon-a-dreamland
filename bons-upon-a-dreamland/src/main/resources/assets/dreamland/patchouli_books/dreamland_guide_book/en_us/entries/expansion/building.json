@@ -1,0 +1,16 @@
+{
+  "name": "Building",
+  "icon": "dreamland_expansion:hive_tiles",
+  "category": "dreamland:expansion",
+  "sortnum": 13,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Signs, hanging signs and boats for the three Dreamland woods; stairs, slabs, walls and bricks for porous stone, pure stone, dried tar, packed tar mud and the hive; opal, kunzite and jelly lanterns; and tar asphalt, which you walk a little faster on."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "From the later journeys: froststone, permafrost and dawn ice bricks, nacre and its tiles, weathered bone bricks, gilded stone and gilded kunzite bricks, petrified planks and a whole set of gilded wood. $(5)Dawn lanterns$() and $(5)pearl lamps$() light them."
+    }
+  ]
+}

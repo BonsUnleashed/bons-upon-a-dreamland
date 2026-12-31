@@ -1,0 +1,26 @@
+{
+  "replace": false,
+  "values": [
+    "dreamland_expansion:porous_stone_slab",
+    "dreamland_expansion:porous_stone_brick_slab",
+    "dreamland_expansion:pure_stone_slab",
+    "dreamland_expansion:pure_stone_brick_slab",
+    "dreamland_expansion:dried_tar_slab",
+    "dreamland_expansion:dried_tar_brick_slab",
+    "dreamland_expansion:packed_tar_mud_slab",
+    "dreamland_expansion:hive_slab",
+    "dreamland_expansion:hive_tile_slab",
+    "dreamland_expansion:tar_asphalt_slab",
+    "dreamland_expansion:banded_drought_stone_slab",
+    "dreamland_expansion:gilded_stone_slab",
+    "dreamland_expansion:hive_wax_slab",
+    "dreamland_expansion:froststone_slab",
+    "dreamland_expansion:froststone_brick_slab",
+    "dreamland_expansion:nacre_slab",
+    "dreamland_expansion:nacre_tile_slab",
+    "dreamland_expansion:permafrost_brick_slab",
+    "dreamland_expansion:gilded_kunzite_brick_slab",
+    "dreamland_expansion:weathered_bone_brick_slab",
+    "dreamland_expansion:petrified_plank_slab"
+  ]
+}

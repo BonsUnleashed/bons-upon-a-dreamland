@@ -1,0 +1,22 @@
+{
+  "name": "Small Growths",
+  "icon": "dreamland_expansion:lantern_pod",
+  "category": "dreamland:expansion",
+  "sortnum": 48,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "dreamland_expansion:lantern_pod",
+      "text": "On trunks of the $(5)Toxic Jungle$() grow $(5)mold shelves$(), strong enough to stand on. Under the crowns hang $(5)lantern pods$(), which light the way and cause no Decay."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(5)Opal crystals$() come up out of the moss of the $(5)Jeweled Forest$() like shoots, in rose, mint and sun.$(br2)In the $(5)Dawnic Frostfield$() stand $(5)frost flowers$() and rime grass; $(5)rime curtains$() hang under arches and branches."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "dreamland_expansion:lucid_anemone",
+      "text": "It grows between the fans of the $(5)Lucid Reef$() and glows brighter than they do. Small shells lie on the silt around it; they can be made into bone meal."
+    }
+  ]
+}

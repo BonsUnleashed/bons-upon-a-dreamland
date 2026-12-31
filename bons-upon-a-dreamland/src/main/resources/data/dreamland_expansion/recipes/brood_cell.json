@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "dreamland:hive_block"
+    },
+    {
+      "item": "dreamland:hive_jelly"
+    }
+  ],
+  "result": {
+    "item": "dreamland_expansion:brood_cell",
+    "count": 1
+  }
+}

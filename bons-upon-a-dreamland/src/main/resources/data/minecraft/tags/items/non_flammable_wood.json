@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "dreamland_expansion:gilded_log",
+    "dreamland_expansion:gilded_planks",
+    "dreamland_expansion:gilded_stairs",
+    "dreamland_expansion:gilded_slab",
+    "dreamland_expansion:gilded_fence",
+    "dreamland_expansion:gilded_fence_gate",
+    "dreamland_expansion:gilded_door",
+    "dreamland_expansion:gilded_trapdoor",
+    "dreamland_expansion:gilded_pressure_plate",
+    "dreamland_expansion:gilded_button"
+  ]
+}

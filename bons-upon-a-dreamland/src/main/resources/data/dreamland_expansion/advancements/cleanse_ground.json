@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "item": "dreamland:purified_dust"
+    },
+    "title": {
+      "translate": "advancement.dreamland_expansion.cleanse_ground.title"
+    },
+    "description": {
+      "translate": "advancement.dreamland_expansion.cleanse_ground.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "a": {
+      "trigger": "dreamland_expansion:action",
+      "conditions": {
+        "action": "cleanse_ground"
+      }
+    }
+  },
+  "parent": "dreamland_expansion:purity_ward"
+}

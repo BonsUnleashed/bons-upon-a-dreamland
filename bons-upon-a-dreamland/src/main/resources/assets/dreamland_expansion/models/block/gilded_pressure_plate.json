@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/pressure_plate_up",
+  "textures": {
+    "texture": "dreamland_expansion:block/gilded_planks"
+  }
+}

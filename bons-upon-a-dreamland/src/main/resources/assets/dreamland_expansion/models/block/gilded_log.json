@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "dreamland_expansion:block/gilded_log",
+    "end": "dreamland_expansion:block/gilded_log_top"
+  }
+}

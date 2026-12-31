@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": {
+    "item": "dreamland_expansion:glimmerfin"
+  },
+  "result": "dreamland_expansion:cooked_glimmerfin",
+  "experience": 0.35,
+  "cookingtime": 100
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/wall_inventory",
+  "textures": {
+    "wall": "dreamland_expansion:block/weathered_bone_bricks"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "item": "dreamland_expansion:spore_sac"
+    },
+    {
+      "item": "dreamland:white_mold_carpet"
+    }
+  ],
+  "result": {
+    "item": "dreamland_expansion:mold_culture",
+    "count": 2
+  }
+}

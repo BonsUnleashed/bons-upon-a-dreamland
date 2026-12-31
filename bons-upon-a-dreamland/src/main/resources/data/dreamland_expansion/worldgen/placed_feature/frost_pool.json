@@ -1,0 +1,23 @@
+{
+  "feature": "dreamland_expansion:frost_pool",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 16
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "MOTION_BLOCKING_NO_LEAVES"
+    },
+    {
+      "type": "dreamland_expansion:avoid_structures",
+      "margin": 10
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Credits",
+  "icon": "minecraft:writable_book",
+  "category": "dreamland:expansion",
+  "sortnum": 99,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Dreamland is by dragoni7, with art by oniyannasama. The Shade, the Ancient Egg and the Dawnic Frostfield are theirs, finished here, and so are the cave carrot, soils, petrified log and Avarishroom textures that this expansion uses."
+    }
+  ]
+}

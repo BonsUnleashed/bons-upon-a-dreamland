@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "dreamland_expansion:block/hive_wax_slab"
+    },
+    "type=top": {
+      "model": "dreamland_expansion:block/hive_wax_slab_top"
+    },
+    "type=double": {
+      "model": "dreamland_expansion:block/hive_wax"
+    }
+  }
+}

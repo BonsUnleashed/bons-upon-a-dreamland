@@ -1,0 +1,19 @@
+{
+  "type": "dreamland_expansion:landmark",
+  "biomes": "#dreamland_expansion:has_structure/divers_bell",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "templates": [
+    {
+      "template": "dreamland_expansion:landmarks/divers_bell",
+      "weight": 1
+    }
+  ],
+  "placement": "seabed",
+  "sink": 1,
+  "max_slope": 2,
+  "foundation": "minecraft:waxed_oxidized_cut_copper",
+  "min_y": 0,
+  "max_y": 50
+}

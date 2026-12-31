@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "B  ",
+    "BB ",
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "dreamland:hive_block"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:hive_stairs",
+    "count": 4
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Moonbells, Pearlmaws, Silkfins",
+  "icon": "dreamland_expansion:lucid_pearl",
+  "category": "dreamland:expansion",
+  "sortnum": 38,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "By day the $(5)Moonbells$() keep to the sea. At nightfall they rise out of it and drift above the waves until morning. They do not mind being landed on, and give you a good push."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A $(5)Pearlmaw$() snaps shut when somebody rushes at it. Come close sneaking, with an empty hand, and it lets you have its pearl. It grows a new one in a day or two."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "dreamland_expansion:lucid_pearl",
+      "text": "It is a little different every time you look at it. Good for lamps and for the $(5)Lucid Pendant$(), which makes a breath last three times as long."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The $(5)Silkfin$() is curious. Swim, and one may come and circle you for a while; in its wake you are as fast as with a dolphin."
+    }
+  ]
+}

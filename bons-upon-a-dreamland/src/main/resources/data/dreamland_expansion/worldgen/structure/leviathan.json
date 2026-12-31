@@ -1,0 +1,113 @@
+{
+  "type": "dreamland_expansion:grand",
+  "biomes": "#dreamland_expansion:has_structure/leviathan",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "switch": "leviathan",
+  "placement": "surface",
+  "foundation": "dreamland:packed_tar_mud",
+  "variants": [
+    {
+      "size": [
+        118,
+        58,
+        50
+      ],
+      "tiles": [
+        {
+          "id": "leviathan_0_0",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "base": false
+        },
+        {
+          "id": "leviathan_0_1",
+          "at": [
+            0,
+            0,
+            24
+          ],
+          "base": false
+        },
+        {
+          "id": "leviathan_1_0",
+          "at": [
+            24,
+            0,
+            0
+          ],
+          "base": false
+        },
+        {
+          "id": "leviathan_1_1",
+          "at": [
+            24,
+            0,
+            24
+          ],
+          "base": false
+        },
+        {
+          "id": "leviathan_2_0",
+          "at": [
+            48,
+            0,
+            0
+          ],
+          "base": false
+        },
+        {
+          "id": "leviathan_2_1",
+          "at": [
+            48,
+            0,
+            24
+          ],
+          "base": false
+        },
+        {
+          "id": "leviathan_3_0",
+          "at": [
+            72,
+            0,
+            0
+          ],
+          "base": false
+        },
+        {
+          "id": "leviathan_3_1",
+          "at": [
+            72,
+            0,
+            24
+          ],
+          "base": false
+        },
+        {
+          "id": "leviathan_4_0",
+          "at": [
+            96,
+            0,
+            0
+          ],
+          "base": false
+        },
+        {
+          "id": "leviathan_4_1",
+          "at": [
+            96,
+            0,
+            24
+          ],
+          "base": false
+        }
+      ]
+    }
+  ],
+  "sink": 15,
+  "max_slope": 14
+}

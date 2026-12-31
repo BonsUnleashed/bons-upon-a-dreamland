@@ -1,0 +1,28 @@
+{
+  "type": "dreamland_expansion:biome_effects",
+  "biomes": "dreamland:toxic_jungle",
+  "ambient_loop": "dreamland_expansion:ambient.toxic_jungle.loop",
+  "additions": {
+    "sound": "dreamland_expansion:ambient.toxic_jungle.additions",
+    "tick_chance": 0.0111
+  },
+  "mood": {
+    "sound": "dreamland_expansion:ambient.toxic_jungle.mood",
+    "tick_delay": 6000,
+    "block_search_extent": 8,
+    "offset": 2.0
+  },
+  "music": {
+    "sound": "minecraft:music.overworld.swamp",
+    "min_delay": 12000,
+    "max_delay": 24000,
+    "replace_current_music": false
+  },
+  "particle": {
+    "options": {
+      "type": "dreamland_expansion:drifting_spore"
+    },
+    "probability": 0.005
+  },
+  "creature_chance": 0.2
+}

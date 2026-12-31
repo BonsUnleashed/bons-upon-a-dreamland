@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "dreamland_expansion:block/lucid_anemone"
+      },
+      {
+        "model": "dreamland_expansion:block/lucid_anemone_1"
+      },
+      {
+        "model": "dreamland_expansion:block/lucid_anemone_2"
+      },
+      {
+        "model": "dreamland_expansion:block/lucid_anemone_3"
+      },
+      {
+        "model": "dreamland_expansion:block/lucid_anemone_4"
+      }
+    ]
+  }
+}

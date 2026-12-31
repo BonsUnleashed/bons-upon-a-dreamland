@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "item": "dreamland:larva_symbiote"
+    },
+    "title": {
+      "translate": "advancement.dreamland_expansion.symbiote_max.title"
+    },
+    "description": {
+      "translate": "advancement.dreamland_expansion.symbiote_max.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "a": {
+      "trigger": "dreamland_expansion:action",
+      "conditions": {
+        "action": "symbiote_max"
+      }
+    }
+  },
+  "parent": "dreamland_expansion:feed_symbiote"
+}

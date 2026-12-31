@@ -1,0 +1,119 @@
+{
+ "scale": 1.0,
+ "translucent": false,
+ "glow": true,
+ "variants": 3,
+ "walk_speed": 0.7812,
+ "run_speed": 1.9231,
+ "lids": [
+  "lid_left",
+  "lid_right"
+ ],
+ "chains": [
+  {
+   "bones": [
+    "mane_right_2",
+    "mane_left_2",
+    "skirt_right_2",
+    "skirt_left_2",
+    "rump_right_2",
+    "rump_left_2"
+   ],
+   "axis": "z",
+   "drag": 0.6
+  },
+  {
+   "bones": [
+    "mane_1",
+    "mane_2",
+    "beard"
+   ],
+   "axis": "z",
+   "drag": 0.6
+  },
+  {
+   "bones": [
+    "tail",
+    "skirt_back"
+   ],
+   "axis": "z",
+   "drag": 0.5
+  },
+  {
+   "bones": [
+    "frond_1",
+    "frond_2",
+    "frond_3"
+   ],
+   "axis": "z",
+   "drag": 0.4
+  }
+ ],
+ "seats": [],
+ "clips": {
+  "attack": 1.2,
+  "death": 2.6,
+  "graze": 5.0,
+  "hurt": 0.45,
+  "idle": 9.0,
+  "idle_alert": 4.0,
+  "idle_quirk": 4.4,
+  "idle_rest": 7.0,
+  "run": 0.8,
+  "special": 2.4,
+  "walk": 1.6
+ },
+ "breath": {
+  "rate": 13,
+  "bones": [
+   {
+    "bone": "back",
+    "pos": [
+     0,
+     0.35,
+     0
+    ]
+   },
+   {
+    "bone": "neck",
+    "rot": [
+     1.2,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": "skirt_right",
+    "rot": [
+     0,
+     0,
+     -1.6
+    ]
+   },
+   {
+    "bone": "skirt_left",
+    "rot": [
+     0,
+     0,
+     1.6
+    ]
+   },
+   {
+    "bone": "mane_right",
+    "rot": [
+     0,
+     0,
+     -1.0
+    ]
+   },
+   {
+    "bone": "mane_left",
+    "rot": [
+     0,
+     0,
+     1.0
+    ]
+   }
+  ]
+ }
+}

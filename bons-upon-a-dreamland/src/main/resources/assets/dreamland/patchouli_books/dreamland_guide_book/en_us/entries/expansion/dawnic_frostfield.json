@@ -1,0 +1,21 @@
+{
+  "name": "Dawnic Frostfield",
+  "icon": "dreamland_expansion:frost_flower",
+  "category": "dreamland:expansion",
+  "sortnum": 35,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A cold country where it is always just about to be morning. Stars of $(5)dawn ice$() stand in the snow, the plum birches wear hoarfrost, and the drifts all lie one way."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(5)Frost water$() is far colder than ice and will not freeze. You will, if you stay in it: it acts like powder snow, and leather boots help the same way."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "dreamland_expansion:dawn_ice",
+      "text": "Clear, slippery, a little warm to look at. It shines faintly and never melts."
+    }
+  ]
+}

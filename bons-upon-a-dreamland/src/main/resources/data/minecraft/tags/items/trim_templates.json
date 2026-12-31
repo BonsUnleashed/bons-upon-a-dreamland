@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "dreamland_expansion:comb_armor_trim_smithing_template",
+    "dreamland_expansion:laurel_armor_trim_smithing_template",
+    "dreamland_expansion:fossil_armor_trim_smithing_template"
+  ]
+}

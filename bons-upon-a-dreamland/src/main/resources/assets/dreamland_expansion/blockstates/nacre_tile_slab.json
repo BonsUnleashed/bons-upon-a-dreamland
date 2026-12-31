@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "dreamland_expansion:block/nacre_tile_slab"
+    },
+    "type=top": {
+      "model": "dreamland_expansion:block/nacre_tile_slab_top"
+    },
+    "type=double": {
+      "model": "dreamland_expansion:block/nacre_tiles"
+    }
+  }
+}

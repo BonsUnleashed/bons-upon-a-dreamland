@@ -1,0 +1,15 @@
+Bons Upon a Dreamland for Minecraft 1.20.1 (Forge), version 2.4.0
+Additions to the Minecraft 1.20.1 port of Dreamland. Published as one file with that port inside it
+(META-INF/jarjar). Created by BonsUnleashed, developed with AI assistance.
+
+Dreamland is by dragoni7, with artwork contributions by oniyannasama (https://github.com/dragoni7/Dreamland-1.19.2).
+From that repository, under its LGPL-3.0: the Shade, the Ancient Egg and the Dawnic Frostfield, which were never
+released and are finished here; the textures of froststone, frost, permafrost, dawn ice and frost water (froststone,
+frost and permafrost with calmer colours); and the cave carrot, soil, petrified log and Avarishroom textures.
+
+License: GNU Lesser General Public License v3.0 (LICENSE.txt and COPYING.GPL-3.0.txt beside this file).
+Source: https://github.com/BonsUnleashed/bons-upon-a-dreamland
+
+Some block and item textures are recolours of Minecraft's own textures (stone bricks, quartz pillars, planks, a door,
+a carrot, a bucket and similar). Minecraft's assets belong to Mojang Studios; the license above does not cover them
+and grants no rights to them. Sounds are Minecraft's own sound events, played at other pitches; no sound file is included.

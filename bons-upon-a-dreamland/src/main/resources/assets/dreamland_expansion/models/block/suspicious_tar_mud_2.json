@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "dreamland_expansion:block/suspicious_tar_mud_2"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "dreamland:dried_tar"
+  },
+  "result": "dreamland_expansion:dried_tar_brick_slab",
+  "count": 2
+}

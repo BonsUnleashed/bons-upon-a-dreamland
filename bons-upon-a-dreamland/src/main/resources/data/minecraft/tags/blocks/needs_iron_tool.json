@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "dreamland_expansion:pure_stone_stairs",
+    "dreamland_expansion:pure_stone_slab",
+    "dreamland_expansion:pure_stone_wall",
+    "dreamland_expansion:pure_stone_brick_stairs",
+    "dreamland_expansion:pure_stone_brick_slab",
+    "dreamland_expansion:pure_stone_brick_wall",
+    "dreamland_expansion:pure_stone_bricks"
+  ]
+}

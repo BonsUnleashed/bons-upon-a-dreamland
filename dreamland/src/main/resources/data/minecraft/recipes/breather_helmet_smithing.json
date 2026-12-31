@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": [],
+  "base": {
+    "item": "dreamland:breather_helmet"
+  },
+  "addition": {
+    "item": "dreamland:necrathene_ingot"
+  },
+  "result": {
+    "item": "dreamland:necrathene_breather_helmet"
+  }
+}

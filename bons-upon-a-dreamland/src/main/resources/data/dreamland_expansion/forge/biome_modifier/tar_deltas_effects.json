@@ -1,0 +1,28 @@
+{
+  "type": "dreamland_expansion:biome_effects",
+  "biomes": "dreamland:tar_deltas",
+  "ambient_loop": "dreamland_expansion:ambient.tar_deltas.loop",
+  "additions": {
+    "sound": "dreamland_expansion:ambient.tar_deltas.additions",
+    "tick_chance": 0.0111
+  },
+  "mood": {
+    "sound": "dreamland_expansion:ambient.tar_deltas.mood",
+    "tick_delay": 6000,
+    "block_search_extent": 8,
+    "offset": 2.0
+  },
+  "music": {
+    "sound": "minecraft:music.overworld.desert",
+    "min_delay": 12000,
+    "max_delay": 24000,
+    "replace_current_music": false
+  },
+  "particle": {
+    "options": {
+      "type": "dreamland_expansion:tar_mist"
+    },
+    "probability": 0.002
+  },
+  "creature_chance": 0.2
+}

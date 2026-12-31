@@ -1,0 +1,156 @@
+{
+  "type": "dreamland_expansion:grand",
+  "biomes": "#dreamland_expansion:has_structure/brood_cathedral",
+  "step": "underground_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "switch": "brood_cathedral",
+  "placement": "cave",
+  "foundation": "dreamland:hive_block",
+  "variants": [
+    {
+      "size": [
+        80,
+        46,
+        55
+      ],
+      "tiles": [
+        {
+          "id": "brood_cathedral_0_0",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "base": true
+        },
+        {
+          "id": "brood_cathedral_0_1",
+          "at": [
+            0,
+            0,
+            24
+          ],
+          "base": true
+        },
+        {
+          "id": "brood_cathedral_0_2",
+          "at": [
+            0,
+            0,
+            48
+          ],
+          "base": false
+        },
+        {
+          "id": "brood_cathedral_1_0",
+          "at": [
+            24,
+            0,
+            0
+          ],
+          "base": true
+        },
+        {
+          "id": "brood_cathedral_1_1",
+          "at": [
+            24,
+            0,
+            24
+          ],
+          "base": true
+        },
+        {
+          "id": "brood_cathedral_1_2",
+          "at": [
+            24,
+            0,
+            48
+          ],
+          "base": true
+        },
+        {
+          "id": "brood_cathedral_2_0",
+          "at": [
+            48,
+            0,
+            0
+          ],
+          "base": true
+        },
+        {
+          "id": "brood_cathedral_2_1",
+          "at": [
+            48,
+            0,
+            24
+          ],
+          "base": true
+        },
+        {
+          "id": "brood_cathedral_2_2",
+          "at": [
+            48,
+            0,
+            48
+          ],
+          "base": true
+        },
+        {
+          "id": "brood_cathedral_3_0",
+          "at": [
+            72,
+            0,
+            0
+          ],
+          "base": true
+        },
+        {
+          "id": "brood_cathedral_3_1",
+          "at": [
+            72,
+            0,
+            24
+          ],
+          "base": true
+        }
+      ],
+      "doors": [
+        [
+          0,
+          6,
+          27
+        ],
+        [
+          31,
+          6,
+          0
+        ],
+        [
+          31,
+          6,
+          54
+        ]
+      ],
+      "outward": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    }
+  ],
+  "min_y": -56,
+  "max_y": 8
+}

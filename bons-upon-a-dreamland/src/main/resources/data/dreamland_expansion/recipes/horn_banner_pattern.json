@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:paper"
+    },
+    {
+      "item": "dreamland_expansion:mirehorn_horn"
+    }
+  ],
+  "result": {
+    "item": "dreamland_expansion:horn_banner_pattern",
+    "count": 1
+  }
+}

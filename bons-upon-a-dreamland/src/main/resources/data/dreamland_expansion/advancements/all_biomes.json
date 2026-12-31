@@ -1,0 +1,100 @@
+{
+  "display": {
+    "icon": {
+      "item": "dreamland:plum_birch_sapling"
+    },
+    "title": {
+      "translate": "advancement.dreamland_expansion.all_biomes.title"
+    },
+    "description": {
+      "translate": "advancement.dreamland_expansion.all_biomes.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "toxic_jungle": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "dreamland:toxic_jungle"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "jeweled_forest": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "dreamland:jeweled_forest"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tar_deltas": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "dreamland:tar_deltas"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "hive": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "dreamland:hive"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "midas_caves": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "dreamland:midas_caves"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "dreamland_expansion:root"
+}

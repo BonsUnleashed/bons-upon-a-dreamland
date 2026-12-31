@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "dreamland_expansion:block/royal_jelly_cell",
+    "end": "dreamland:block/hive_block"
+  }
+}

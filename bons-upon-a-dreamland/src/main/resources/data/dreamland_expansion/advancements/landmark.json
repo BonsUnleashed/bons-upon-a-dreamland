@@ -1,0 +1,109 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:map"
+    },
+    "title": {
+      "translate": "advancement.dreamland_expansion.landmark.title"
+    },
+    "description": {
+      "translate": "advancement.dreamland_expansion.landmark.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "breathers_camp": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "dreamland_expansion:breathers_camp"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "fossil_dig": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "dreamland_expansion:fossil_dig"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "opal_observatory": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "dreamland_expansion:opal_observatory"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "hive_heart": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "dreamland_expansion:hive_heart"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "gilded_vault": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "dreamland_expansion:gilded_vault"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "dreamland_expansion:root",
+  "requirements": [
+    [
+      "breathers_camp",
+      "fossil_dig",
+      "opal_observatory",
+      "hive_heart",
+      "gilded_vault"
+    ]
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "replace": false,
+  "values": [
+    "dreamland_expansion:porous_stone_stairs",
+    "dreamland_expansion:porous_stone_brick_stairs",
+    "dreamland_expansion:pure_stone_stairs",
+    "dreamland_expansion:pure_stone_brick_stairs",
+    "dreamland_expansion:dried_tar_stairs",
+    "dreamland_expansion:dried_tar_brick_stairs",
+    "dreamland_expansion:packed_tar_mud_stairs",
+    "dreamland_expansion:hive_stairs",
+    "dreamland_expansion:hive_tile_stairs",
+    "dreamland_expansion:tar_asphalt_stairs",
+    "dreamland_expansion:banded_drought_stone_stairs",
+    "dreamland_expansion:gilded_stone_stairs",
+    "dreamland_expansion:hive_wax_stairs",
+    "dreamland_expansion:froststone_stairs",
+    "dreamland_expansion:froststone_brick_stairs",
+    "dreamland_expansion:nacre_stairs",
+    "dreamland_expansion:nacre_tile_stairs",
+    "dreamland_expansion:permafrost_brick_stairs",
+    "dreamland_expansion:gilded_kunzite_brick_stairs",
+    "dreamland_expansion:weathered_bone_brick_stairs",
+    "dreamland_expansion:petrified_plank_stairs"
+  ]
+}

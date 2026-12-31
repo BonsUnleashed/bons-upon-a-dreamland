@@ -1,0 +1,31 @@
+{
+  "multipart": [
+    {
+      "apply": [
+        {
+          "model": "dreamland_expansion:block/frost_flower"
+        },
+        {
+          "model": "dreamland_expansion:block/frost_flower_1"
+        },
+        {
+          "model": "dreamland_expansion:block/frost_flower_2"
+        },
+        {
+          "model": "dreamland_expansion:block/frost_flower_3"
+        },
+        {
+          "model": "dreamland_expansion:block/frost_flower_4"
+        }
+      ]
+    },
+    {
+      "when": {
+        "snowy": "true"
+      },
+      "apply": {
+        "model": "minecraft:block/snow_height2"
+      }
+    }
+  ]
+}

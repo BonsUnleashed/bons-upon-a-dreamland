@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "dreamland:jeweled_forest",
+  "spawners": {
+    "type": "dreamland_expansion:glasswing",
+    "weight": 30,
+    "minCount": 4,
+    "maxCount": 7
+  }
+}

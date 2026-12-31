@@ -1,0 +1,12 @@
+{
+  "name": "Gildcrabs",
+  "icon": "dreamland:kunzite_point",
+  "category": "dreamland:expansion",
+  "sortnum": 22,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A hermit crab that lives in a geode and closes the door when you come near. Wait quietly, or hold out a gold nugget. A pickaxe takes the crystals off its shell; the crab grows new ones."
+    }
+  ]
+}

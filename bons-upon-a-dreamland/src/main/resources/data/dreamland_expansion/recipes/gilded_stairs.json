@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "P  ",
+    "PP ",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "item": "dreamland_expansion:gilded_planks"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:gilded_stairs",
+    "count": 4
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "type": "dreamland_expansion:grand",
+  "biomes": "#dreamland_expansion:has_structure/golden_court",
+  "step": "fluid_springs",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "switch": "golden_court",
+  "placement": "cave",
+  "foundation": "dreamland:kunzite",
+  "variants": [
+    {
+      "size": [
+        92,
+        36,
+        51
+      ],
+      "tiles": [
+        {
+          "id": "golden_court_0_0",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "base": false
+        },
+        {
+          "id": "golden_court_0_1",
+          "at": [
+            0,
+            0,
+            24
+          ],
+          "base": false
+        },
+        {
+          "id": "golden_court_1_0",
+          "at": [
+            24,
+            0,
+            0
+          ],
+          "base": false
+        },
+        {
+          "id": "golden_court_1_1",
+          "at": [
+            24,
+            0,
+            24
+          ],
+          "base": false
+        },
+        {
+          "id": "golden_court_2_0",
+          "at": [
+            48,
+            0,
+            0
+          ],
+          "base": false
+        },
+        {
+          "id": "golden_court_2_1",
+          "at": [
+            48,
+            0,
+            24
+          ],
+          "base": false
+        },
+        {
+          "id": "golden_court_2_2",
+          "at": [
+            48,
+            0,
+            48
+          ],
+          "base": false
+        },
+        {
+          "id": "golden_court_3_0",
+          "at": [
+            72,
+            0,
+            0
+          ],
+          "base": false
+        },
+        {
+          "id": "golden_court_3_1",
+          "at": [
+            72,
+            0,
+            24
+          ],
+          "base": false
+        }
+      ],
+      "doors": [
+        [
+          0,
+          7,
+          25
+        ],
+        [
+          58,
+          7,
+          50
+        ]
+      ],
+      "outward": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    }
+  ],
+  "min_y": -56,
+  "max_y": 12
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "NNN",
+    "NCN",
+    "NNN"
+  ],
+  "key": {
+    "N": {
+      "item": "minecraft:iron_nugget"
+    },
+    "C": {
+      "item": "dreamland:hive_jelly"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:jelly_lantern",
+    "count": 1
+  }
+}

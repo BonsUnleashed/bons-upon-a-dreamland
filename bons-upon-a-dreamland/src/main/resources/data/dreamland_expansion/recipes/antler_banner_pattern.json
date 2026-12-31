@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:paper"
+    },
+    {
+      "item": "dreamland_expansion:dawn_antler"
+    }
+  ],
+  "result": {
+    "item": "dreamland_expansion:antler_banner_pattern",
+    "count": 1
+  }
+}

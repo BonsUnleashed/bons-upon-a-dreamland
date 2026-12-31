@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " G ",
+    "GFG",
+    " G "
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "F": {
+      "item": "dreamland:golden_flour"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:midas_ring",
+    "count": 1
+  }
+}

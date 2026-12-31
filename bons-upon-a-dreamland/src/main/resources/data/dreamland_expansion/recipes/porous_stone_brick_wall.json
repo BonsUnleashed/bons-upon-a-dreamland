@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BBB",
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "dreamland_expansion:porous_stone_bricks"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:porous_stone_brick_wall",
+    "count": 6
+  }
+}

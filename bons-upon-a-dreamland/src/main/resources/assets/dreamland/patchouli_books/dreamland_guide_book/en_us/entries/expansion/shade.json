@@ -1,0 +1,21 @@
+{
+  "name": "The Shade",
+  "icon": "dreamland_expansion:shade_spawn_egg",
+  "category": "dreamland:expansion",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A small crested creature of the $(5)Toxic Jungle$(), dark as the haze it lives in, with eyes like embers. Shades inhale the spores of bursting $(5)spore nodes$(), which keeps the mold from spreading as quickly where they live."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "They keep to the dark and follow travellers at a distance, backing off when looked at directly. They flee bright light and anyone carrying a lantern or torch. A Shade only hunts the weakened: anything carrying $(4)Decay$(), in the dark. A breather keeps you safe from them."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "dreamland_expansion:spore_sac",
+      "text": "Shades carry their spores in a sac. Bowls of $(5)Mold Culture$() can be made from it."
+    }
+  ]
+}

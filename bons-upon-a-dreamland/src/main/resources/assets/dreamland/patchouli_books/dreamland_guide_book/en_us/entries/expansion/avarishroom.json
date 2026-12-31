@@ -1,0 +1,12 @@
+{
+  "name": "The Avarishroom",
+  "icon": "dreamland_expansion:avarishroom",
+  "category": "dreamland:expansion",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A greedy mushroom of the $(5)Midas Caves$(). It pulls dropped gold toward itself and eats it, or can be fed by hand. It grows as it eats; full grown, nine more ingots' worth makes it fruit an $(5)Avarice Truffle$(), which brings luck, and then it shrinks and grows again: about fourteen ingots a truffle."
+    }
+  ]
+}

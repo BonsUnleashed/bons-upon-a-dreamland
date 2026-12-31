@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "dreamland:jeweled_forest",
+  "spawners": {
+    "type": "dreamland_expansion:gemfowl",
+    "weight": 140,
+    "minCount": 2,
+    "maxCount": 4
+  }
+}

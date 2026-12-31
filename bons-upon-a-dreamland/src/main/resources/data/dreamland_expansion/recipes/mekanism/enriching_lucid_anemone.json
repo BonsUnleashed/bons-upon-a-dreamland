@@ -1,0 +1,18 @@
+{
+  "type": "mekanism:enriching",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "input": {
+    "ingredient": {
+      "item": "dreamland_expansion:lucid_anemone"
+    }
+  },
+  "output": {
+    "item": "minecraft:magenta_dye",
+    "count": 2
+  }
+}

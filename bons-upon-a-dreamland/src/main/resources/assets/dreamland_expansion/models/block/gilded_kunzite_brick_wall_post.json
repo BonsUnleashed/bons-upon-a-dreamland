@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_wall_post",
+  "textures": {
+    "wall": "dreamland_expansion:block/gilded_kunzite_bricks"
+  }
+}

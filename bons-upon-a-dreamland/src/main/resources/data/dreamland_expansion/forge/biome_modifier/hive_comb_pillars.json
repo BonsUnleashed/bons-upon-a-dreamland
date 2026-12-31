@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_features",
+  "biomes": "dreamland:hive",
+  "features": [
+    "dreamland_expansion:comb_pillar"
+  ],
+  "step": "underground_decoration"
+}

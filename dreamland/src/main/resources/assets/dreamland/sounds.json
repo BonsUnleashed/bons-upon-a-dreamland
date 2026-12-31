@@ -1,0 +1,210 @@
+{
+    "hive_block_break": {
+        "category": "neutral",
+        "sounds": [
+            {
+                "name": "dreamland:hive_block_break1"
+            },
+            {
+                "name": "dreamland:hive_block_break2"
+            },
+            {
+                "name": "dreamland:hive_block_break3"
+            },
+            {
+                "name": "dreamland:hive_block_break4"
+            },
+            {
+                "name": "dreamland:hive_block_break5"
+            }
+        ],
+        "subtitle": "dreamland.sounds.subtitle.hive_block_break"
+    },
+    "hive_block_step": {
+        "category": "neutral",
+        "sounds": [
+            {
+                "name": "dreamland:hive_block_step1"
+            },
+            {
+                "name": "dreamland:hive_block_step2"
+            },
+            {
+                "name": "dreamland:hive_block_step3"
+            },
+            {
+                "name": "dreamland:hive_block_step4"
+            },
+            {
+                "name": "dreamland:hive_block_step5"
+            },
+            {
+                "name": "dreamland:hive_block_step6"
+            }
+        ],
+        "subtitle": "dreamland.sounds.subtitle.hive_block_step"
+    },
+    "hive_jelly_step": {
+        "category": "neutral",
+        "sounds": [
+            {
+                "name": "dreamland:hive_jelly_step_1"
+            },
+            {
+                "name": "dreamland:hive_jelly_step_2"
+            },
+            {
+                "name": "dreamland:hive_jelly_step_3"
+            },
+            {
+                "name": "dreamland:hive_jelly_step_4"
+            }
+        ],
+        "subtitle": "dreamland.sounds.subtitle.hive_jelly_step"
+    },
+    "larva_ambient": {
+        "category": "neutral",
+        "sounds": [
+            {
+                "name": "dreamland:larva_ambient_1"
+            },
+            {
+                "name": "dreamland:larva_ambient_2"
+            },
+            {
+                "name": "dreamland:larva_ambient_3"
+            },
+            {
+                "name": "dreamland:larva_ambient_4"
+            },
+            {
+                "name": "dreamland:larva_ambient_5"
+            }
+        ],
+        "subtitle": "dreamland.sounds.subtitle.larva_ambient"
+    },
+    "larva_hit": {
+        "category": "neutral",
+        "sounds": [
+            {
+                "name": "dreamland:larva_hit_1"
+            },
+            {
+                "name": "dreamland:larva_hit_2"
+            },
+            {
+                "name": "dreamland:larva_hit_3"
+            }
+        ],
+        "subtitle": "dreamland.sounds.subtitle.larva_hit"
+    },
+    "larva_die": {
+        "category": "neutral",
+        "sounds": [
+            {
+                "name": "dreamland:larva_die"
+            }
+        ],
+        "subtitle": "dreamland.sounds.subtitle.larva_die"
+    },
+    "hive_jelly_break": {
+        "category": "block",
+        "sounds": [
+            {
+                "name": "minecraft:block.slime_block.break",
+                "type": "event"
+            }
+        ],
+        "subtitle": "subtitles.block.dreamland.hive_jelly.break"
+    },
+    "entity.ooze.ambient": {
+        "category": "hostile",
+        "sounds": [
+            {
+                "name": "minecraft:entity.slime.squish",
+                "type": "event"
+            }
+        ],
+        "subtitle": "subtitles.entity.dreamland.ooze.ambient"
+    },
+    "entity.ooze.hurt": {
+        "category": "hostile",
+        "sounds": [
+            {
+                "name": "minecraft:entity.slime.hurt",
+                "type": "event"
+            }
+        ],
+        "subtitle": "subtitles.entity.dreamland.ooze.hurt"
+    },
+    "entity.ooze.death": {
+        "category": "hostile",
+        "sounds": [
+            {
+                "name": "minecraft:entity.slime.death",
+                "type": "event"
+            }
+        ],
+        "subtitle": "subtitles.entity.dreamland.ooze.death"
+    },
+    "entity.bumble_beast.ambient": {
+        "category": "neutral",
+        "sounds": [
+            {
+                "name": "minecraft:block.beehive.work",
+                "type": "event"
+            }
+        ],
+        "subtitle": "subtitles.entity.dreamland.bumble_beast.ambient"
+    },
+    "entity.bumble_beast.hurt": {
+        "category": "neutral",
+        "sounds": [
+            {
+                "name": "minecraft:entity.bee.hurt",
+                "type": "event"
+            }
+        ],
+        "subtitle": "subtitles.entity.dreamland.bumble_beast.hurt"
+    },
+    "entity.bumble_beast.death": {
+        "category": "neutral",
+        "sounds": [
+            {
+                "name": "minecraft:entity.bee.death",
+                "type": "event"
+            }
+        ],
+        "subtitle": "subtitles.entity.dreamland.bumble_beast.death"
+    },
+    "entity.opal_shell.step": {
+        "category": "neutral",
+        "sounds": [
+            {
+                "name": "minecraft:entity.cow.step",
+                "type": "event"
+            }
+        ],
+        "subtitle": "subtitles.entity.dreamland.opal_shell.step"
+    },
+    "entity.opal_shell.hurt": {
+        "category": "neutral",
+        "sounds": [
+            {
+                "name": "minecraft:entity.generic.hurt",
+                "type": "event"
+            }
+        ],
+        "subtitle": "subtitles.entity.dreamland.opal_shell.hurt"
+    },
+    "entity.opal_shell.death": {
+        "category": "neutral",
+        "sounds": [
+            {
+                "name": "minecraft:entity.generic.death",
+                "type": "event"
+            }
+        ],
+        "subtitle": "subtitles.entity.dreamland.opal_shell.death"
+    }
+}

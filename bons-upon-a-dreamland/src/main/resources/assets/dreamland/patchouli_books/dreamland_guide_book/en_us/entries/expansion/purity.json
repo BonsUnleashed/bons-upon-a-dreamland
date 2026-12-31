@@ -1,0 +1,27 @@
+{
+  "name": "Purity against Blight",
+  "icon": "dreamland_expansion:purity_ward",
+  "category": "dreamland:expansion",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The mold of the $(5)Toxic Jungle$() spreads on its own. These notes are for keeping it in check."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "dreamland_expansion:purity_ward",
+      "text": "Inside its radius (twelve blocks) mold and spore nodes do not spread, and the air counts as clean: you can heal, and spore nodes cause no $(4)Decay$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "dreamland:purified_dust",
+      "text": "Use purified dust on blighted ground to cleanse a small patch: toxic grass and dirt return to grass and dirt, mold to moss, spore nodes vanish."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "dreamland_expansion:spore_meter",
+      "text": "Reads how much mold, how many spore nodes and how much blighted ground are around you, and whether a ward covers the spot."
+    }
+  ]
+}

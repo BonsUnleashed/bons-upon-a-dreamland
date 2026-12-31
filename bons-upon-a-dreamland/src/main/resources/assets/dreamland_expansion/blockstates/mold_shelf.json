@@ -1,0 +1,110 @@
+{
+  "variants": {
+    "facing=south,half=bottom": [
+      {
+        "model": "dreamland_expansion:block/mold_shelf"
+      },
+      {
+        "model": "dreamland_expansion:block/mold_shelf_b"
+      },
+      {
+        "model": "dreamland_expansion:block/mold_shelf_c"
+      }
+    ],
+    "facing=south,half=top": [
+      {
+        "model": "dreamland_expansion:block/mold_shelf_top"
+      },
+      {
+        "model": "dreamland_expansion:block/mold_shelf_top_b"
+      },
+      {
+        "model": "dreamland_expansion:block/mold_shelf_top_c"
+      }
+    ],
+    "facing=west,half=bottom": [
+      {
+        "model": "dreamland_expansion:block/mold_shelf",
+        "y": 90
+      },
+      {
+        "model": "dreamland_expansion:block/mold_shelf_b",
+        "y": 90
+      },
+      {
+        "model": "dreamland_expansion:block/mold_shelf_c",
+        "y": 90
+      }
+    ],
+    "facing=west,half=top": [
+      {
+        "model": "dreamland_expansion:block/mold_shelf_top",
+        "y": 90
+      },
+      {
+        "model": "dreamland_expansion:block/mold_shelf_top_b",
+        "y": 90
+      },
+      {
+        "model": "dreamland_expansion:block/mold_shelf_top_c",
+        "y": 90
+      }
+    ],
+    "facing=north,half=bottom": [
+      {
+        "model": "dreamland_expansion:block/mold_shelf",
+        "y": 180
+      },
+      {
+        "model": "dreamland_expansion:block/mold_shelf_b",
+        "y": 180
+      },
+      {
+        "model": "dreamland_expansion:block/mold_shelf_c",
+        "y": 180
+      }
+    ],
+    "facing=north,half=top": [
+      {
+        "model": "dreamland_expansion:block/mold_shelf_top",
+        "y": 180
+      },
+      {
+        "model": "dreamland_expansion:block/mold_shelf_top_b",
+        "y": 180
+      },
+      {
+        "model": "dreamland_expansion:block/mold_shelf_top_c",
+        "y": 180
+      }
+    ],
+    "facing=east,half=bottom": [
+      {
+        "model": "dreamland_expansion:block/mold_shelf",
+        "y": 270
+      },
+      {
+        "model": "dreamland_expansion:block/mold_shelf_b",
+        "y": 270
+      },
+      {
+        "model": "dreamland_expansion:block/mold_shelf_c",
+        "y": 270
+      }
+    ],
+    "facing=east,half=top": [
+      {
+        "model": "dreamland_expansion:block/mold_shelf_top",
+        "y": 270
+      },
+      {
+        "model": "dreamland_expansion:block/mold_shelf_top_b",
+        "y": 270
+      },
+      {
+        "model": "dreamland_expansion:block/mold_shelf_top_c",
+        "y": 270
+      }
+    ]
+  }
+}

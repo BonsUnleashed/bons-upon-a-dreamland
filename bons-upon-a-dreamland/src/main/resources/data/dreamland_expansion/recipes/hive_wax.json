@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BJ",
+    "JB"
+  ],
+  "key": {
+    "B": {
+      "item": "dreamland:hive_block"
+    },
+    "J": {
+      "item": "dreamland:hive_jelly"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:hive_wax",
+    "count": 4
+  }
+}

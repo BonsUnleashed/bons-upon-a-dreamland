@@ -1,0 +1,31 @@
+{
+  "multipart": [
+    {
+      "apply": [
+        {
+          "model": "dreamland_expansion:block/rime_grass"
+        },
+        {
+          "model": "dreamland_expansion:block/rime_grass_1"
+        },
+        {
+          "model": "dreamland_expansion:block/rime_grass_2"
+        },
+        {
+          "model": "dreamland_expansion:block/rime_grass_3"
+        },
+        {
+          "model": "dreamland_expansion:block/rime_grass_4"
+        }
+      ]
+    },
+    {
+      "when": {
+        "snowy": "true"
+      },
+      "apply": {
+        "model": "minecraft:block/snow_height2"
+      }
+    }
+  ]
+}

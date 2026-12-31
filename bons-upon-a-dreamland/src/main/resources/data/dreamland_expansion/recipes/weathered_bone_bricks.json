@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BB",
+    "BB"
+  ],
+  "key": {
+    "B": {
+      "item": "dreamland_expansion:weathered_bone"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:weathered_bone_bricks",
+    "count": 4
+  }
+}

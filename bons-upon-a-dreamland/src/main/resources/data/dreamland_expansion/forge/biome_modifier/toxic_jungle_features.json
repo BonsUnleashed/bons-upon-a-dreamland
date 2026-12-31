@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": "dreamland:toxic_jungle",
+  "features": [
+    "dreamland_expansion:fallen_mold_log",
+    "dreamland_expansion:giant_puffball"
+  ],
+  "step": "vegetal_decoration"
+}

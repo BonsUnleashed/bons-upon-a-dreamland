@@ -1,0 +1,26 @@
+{
+  "name": "Dawnharts and Flurries",
+  "icon": "dreamland_expansion:dawn_antler",
+  "category": "dreamland:expansion",
+  "sortnum": 36,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The $(5)Dawnhart$() turns to the sun when it rises, lifts its antlers and stands quite still. Frost flowers come up round its feet. It runs from anybody who does not sneak."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "dreamland_expansion:dawn_antler",
+      "text": "Once in a while an antler is left lying in the snow after sunrise. Nobody has to be hunted for it."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "dreamland_expansion:dawn_brooch",
+      "text": "Made from a dawn antler: the cold of frost water and powder snow does not reach you."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(5)Flurries$() are mostly feathers. They dive into the snow when somebody runs at them, roll down slopes because they can, and do not mind snowballs."
+    }
+  ]
+}

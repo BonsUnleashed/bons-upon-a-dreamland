@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "tip=false": {
+      "model": "dreamland_expansion:block/jelly_curtain"
+    },
+    "tip=true": {
+      "model": "dreamland_expansion:block/jelly_curtain_tip"
+    }
+  }
+}

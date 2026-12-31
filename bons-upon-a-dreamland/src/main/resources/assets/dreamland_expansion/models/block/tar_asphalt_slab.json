@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "dreamland_expansion:block/tar_asphalt",
+    "top": "dreamland_expansion:block/tar_asphalt",
+    "side": "dreamland_expansion:block/tar_asphalt"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "B  ",
+    "BB ",
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "dreamland_expansion:hive_wax"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:hive_wax_stairs",
+    "count": 4
+  }
+}

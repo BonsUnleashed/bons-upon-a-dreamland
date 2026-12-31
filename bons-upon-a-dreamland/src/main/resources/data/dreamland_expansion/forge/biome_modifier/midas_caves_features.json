@@ -1,0 +1,11 @@
+{
+  "type": "forge:add_features",
+  "biomes": "dreamland:midas_caves",
+  "features": [
+    "dreamland_expansion:kunzite_pillar",
+    "dreamland_expansion:midashroom_grove",
+    "dreamland_expansion:cave_carrot_patch_midas",
+    "dreamland_expansion:deep_soil_patch_midas"
+  ],
+  "step": "underground_decoration"
+}

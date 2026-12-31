@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:tube_coral_block"
+    },
+    {
+      "item": "minecraft:tube_coral_block"
+    },
+    {
+      "item": "minecraft:tube_coral_block"
+    },
+    {
+      "item": "minecraft:tube_coral_block"
+    },
+    {
+      "item": "minecraft:glow_ink_sac"
+    }
+  ],
+  "result": {
+    "item": "dreamland_expansion:teal_lucid_coral",
+    "count": 4
+  }
+}

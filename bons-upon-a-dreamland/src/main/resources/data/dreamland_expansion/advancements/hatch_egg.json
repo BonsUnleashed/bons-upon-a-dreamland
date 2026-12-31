@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "item": "dreamland:ancient_egg"
+    },
+    "title": {
+      "translate": "advancement.dreamland_expansion.hatch_egg.title"
+    },
+    "description": {
+      "translate": "advancement.dreamland_expansion.hatch_egg.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "a": {
+      "trigger": "dreamland_expansion:action",
+      "conditions": {
+        "action": "hatch_egg"
+      }
+    }
+  },
+  "parent": "dreamland_expansion:root"
+}

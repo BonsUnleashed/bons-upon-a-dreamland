@@ -1,0 +1,21 @@
+{
+  "name": "Giants of the Mold",
+  "icon": "dreamland_expansion:lantern_pod",
+  "category": "dreamland:expansion",
+  "sortnum": 15,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(5)Moldmanes$() are shaggy giants of the Toxic Jungle with a garden of spore puffs on their backs. Shears take the puffs; they grow back."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(5)Stiltwalkers$() wade through the haze on five-block legs, a glowing pod swinging between them. Sneak near one and it flares its light for you."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "dreamland_expansion:lantern_pod",
+      "text": "The pod keeps shining after the Stiltwalker is gone."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "S",
+    "S"
+  ],
+  "key": {
+    "S": {
+      "item": "dreamland_expansion:nacre_tiles"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:nacre_pillar",
+    "count": 2
+  }
+}

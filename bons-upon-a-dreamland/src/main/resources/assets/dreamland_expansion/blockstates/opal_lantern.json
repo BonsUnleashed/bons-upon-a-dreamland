@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "dreamland_expansion:block/opal_lantern"
+    },
+    "hanging=true": {
+      "model": "dreamland_expansion:block/opal_lantern_hanging"
+    }
+  }
+}

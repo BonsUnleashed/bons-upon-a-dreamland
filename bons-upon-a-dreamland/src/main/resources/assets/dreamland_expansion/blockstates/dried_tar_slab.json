@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "dreamland_expansion:block/dried_tar_slab"
+    },
+    "type=top": {
+      "model": "dreamland_expansion:block/dried_tar_slab_top"
+    },
+    "type=double": {
+      "model": "dreamland:block/dried_tar"
+    }
+  }
+}

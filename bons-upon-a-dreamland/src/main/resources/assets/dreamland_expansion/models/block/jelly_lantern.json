@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_lantern",
+  "textures": {
+    "lantern": "dreamland_expansion:block/jelly_lantern"
+  },
+  "render_type": "minecraft:cutout"
+}

@@ -1,0 +1,24 @@
+{
+  "replace": false,
+  "values": [
+    "dreamland_expansion:porous_stone_wall",
+    "dreamland_expansion:porous_stone_brick_wall",
+    "dreamland_expansion:pure_stone_wall",
+    "dreamland_expansion:pure_stone_brick_wall",
+    "dreamland_expansion:dried_tar_wall",
+    "dreamland_expansion:dried_tar_brick_wall",
+    "dreamland_expansion:packed_tar_mud_wall",
+    "dreamland_expansion:hive_wall",
+    "dreamland_expansion:hive_tile_wall",
+    "dreamland_expansion:banded_drought_stone_wall",
+    "dreamland_expansion:gilded_stone_wall",
+    "dreamland_expansion:hive_wax_wall",
+    "dreamland_expansion:froststone_wall",
+    "dreamland_expansion:froststone_brick_wall",
+    "dreamland_expansion:nacre_wall",
+    "dreamland_expansion:nacre_tile_wall",
+    "dreamland_expansion:permafrost_brick_wall",
+    "dreamland_expansion:gilded_kunzite_brick_wall",
+    "dreamland_expansion:weathered_bone_brick_wall"
+  ]
+}

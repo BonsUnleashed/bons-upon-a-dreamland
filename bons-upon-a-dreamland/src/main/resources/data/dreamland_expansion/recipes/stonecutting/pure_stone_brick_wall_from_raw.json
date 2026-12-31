@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "dreamland:pure_stone"
+  },
+  "result": "dreamland_expansion:pure_stone_brick_wall",
+  "count": 1
+}

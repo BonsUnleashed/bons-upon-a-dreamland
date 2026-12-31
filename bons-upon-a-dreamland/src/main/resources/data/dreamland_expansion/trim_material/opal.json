@@ -1,0 +1,9 @@
+{
+  "asset_name": "dlx_opal",
+  "description": {
+    "color": "#7ff0d6",
+    "translate": "trim_material.dreamland_expansion.opal"
+  },
+  "ingredient": "dreamland:opal",
+  "item_model_index": 0.01
+}

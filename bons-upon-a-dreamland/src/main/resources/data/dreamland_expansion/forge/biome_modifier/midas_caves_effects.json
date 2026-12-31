@@ -1,0 +1,27 @@
+{
+  "type": "dreamland_expansion:biome_effects",
+  "biomes": "dreamland:midas_caves",
+  "ambient_loop": "dreamland_expansion:ambient.midas_caves.loop",
+  "additions": {
+    "sound": "dreamland_expansion:ambient.midas_caves.additions",
+    "tick_chance": 0.01
+  },
+  "mood": {
+    "sound": "dreamland_expansion:ambient.midas_caves.mood",
+    "tick_delay": 6000,
+    "block_search_extent": 8,
+    "offset": 2.0
+  },
+  "music": {
+    "sound": "minecraft:music.overworld.lush_caves",
+    "min_delay": 12000,
+    "max_delay": 24000,
+    "replace_current_music": false
+  },
+  "particle": {
+    "options": {
+      "type": "dreamland_expansion:golden_mote"
+    },
+    "probability": 0.003
+  }
+}

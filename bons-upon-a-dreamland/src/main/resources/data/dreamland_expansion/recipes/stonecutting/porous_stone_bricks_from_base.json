@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "dreamland:porous_stone"
+  },
+  "result": "dreamland_expansion:porous_stone_bricks",
+  "count": 1
+}

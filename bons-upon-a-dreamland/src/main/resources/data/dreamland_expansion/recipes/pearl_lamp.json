@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "NNN",
+    "NPN",
+    "NNN"
+  ],
+  "key": {
+    "N": {
+      "item": "dreamland_expansion:nacre"
+    },
+    "P": {
+      "item": "dreamland_expansion:lucid_pearl"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:pearl_lamp",
+    "count": 4
+  }
+}

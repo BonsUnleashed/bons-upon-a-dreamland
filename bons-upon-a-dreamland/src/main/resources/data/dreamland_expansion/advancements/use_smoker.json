@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "item": "dreamland_expansion:hive_smoker"
+    },
+    "title": {
+      "translate": "advancement.dreamland_expansion.use_smoker.title"
+    },
+    "description": {
+      "translate": "advancement.dreamland_expansion.use_smoker.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "a": {
+      "trigger": "dreamland_expansion:action",
+      "conditions": {
+        "action": "use_smoker"
+      }
+    }
+  },
+  "parent": "dreamland_expansion:root"
+}

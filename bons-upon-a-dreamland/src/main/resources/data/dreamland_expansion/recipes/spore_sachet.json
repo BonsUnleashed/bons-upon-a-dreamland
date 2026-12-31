@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:leather"
+    },
+    {
+      "item": "dreamland:purified_dust"
+    },
+    {
+      "item": "dreamland:purified_dust"
+    },
+    {
+      "item": "minecraft:string"
+    }
+  ],
+  "result": {
+    "item": "dreamland_expansion:spore_sachet",
+    "count": 1
+  }
+}

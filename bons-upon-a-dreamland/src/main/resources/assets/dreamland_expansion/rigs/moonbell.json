@@ -1,0 +1,122 @@
+{
+ "scale": 1.0,
+ "translucent": true,
+ "glow": true,
+ "variants": 3,
+ "walk_speed": 0.0,
+ "run_speed": 0.0,
+ "lids": [],
+ "chains": [
+  {
+   "bones": [
+    "arm_1_1",
+    "arm_1_2",
+    "arm_1_3"
+   ],
+   "axis": "z",
+   "drag": 0.55
+  },
+  {
+   "bones": [
+    "arm_2_1",
+    "arm_2_2",
+    "arm_2_3"
+   ],
+   "axis": "z",
+   "drag": 0.55
+  },
+  {
+   "bones": [
+    "arm_3_1",
+    "arm_3_2",
+    "arm_3_3"
+   ],
+   "axis": "z",
+   "drag": 0.55
+  },
+  {
+   "bones": [
+    "arm_4_1",
+    "arm_4_2",
+    "arm_4_3"
+   ],
+   "axis": "z",
+   "drag": 0.55
+  },
+  {
+   "bones": [
+    "ribbon_1_1",
+    "ribbon_1_2",
+    "ribbon_1_3"
+   ],
+   "axis": "z",
+   "drag": 0.75
+  },
+  {
+   "bones": [
+    "ribbon_2_1",
+    "ribbon_2_2",
+    "ribbon_2_3"
+   ],
+   "axis": "z",
+   "drag": 0.75
+  },
+  {
+   "bones": [
+    "ribbon_3_1",
+    "ribbon_3_2",
+    "ribbon_3_3"
+   ],
+   "axis": "z",
+   "drag": 0.75
+  },
+  {
+   "bones": [
+    "ribbon_4_1",
+    "ribbon_4_2",
+    "ribbon_4_3"
+   ],
+   "axis": "z",
+   "drag": 0.75
+  },
+  {
+   "bones": [
+    "ribbon_5_1",
+    "ribbon_5_2",
+    "ribbon_5_3"
+   ],
+   "axis": "z",
+   "drag": 0.75
+  }
+ ],
+ "seats": [],
+ "clips": {
+  "bounce": 0.7,
+  "death": 2.6,
+  "float": 8.0,
+  "hurt": 0.45,
+  "idle": 8.0,
+  "idle_alert": 4.0,
+  "idle_quirk": 4.4,
+  "special": 3.4,
+  "swim": 2.4
+ },
+ "breath": {
+  "rate": 9,
+  "bones": [
+   {
+    "bone": "moon",
+    "rot": [
+     0,
+     2.5,
+     0
+    ],
+    "pos": [
+     0,
+     0.2,
+     0
+    ]
+   }
+  ]
+ }
+}

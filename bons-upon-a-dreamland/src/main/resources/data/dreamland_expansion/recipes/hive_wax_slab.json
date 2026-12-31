@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "dreamland_expansion:hive_wax"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:hive_wax_slab",
+    "count": 6
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "dreamland_expansion:biome_effects",
+  "biomes": "dreamland:jeweled_forest",
+  "ambient_loop": "dreamland_expansion:ambient.jeweled_forest.loop",
+  "additions": {
+    "sound": "dreamland_expansion:ambient.jeweled_forest.additions",
+    "tick_chance": 0.008
+  },
+  "mood": {
+    "sound": "minecraft:ambient.cave",
+    "tick_delay": 6000,
+    "block_search_extent": 8,
+    "offset": 2.0
+  },
+  "music": {
+    "sound": "minecraft:music.overworld.cherry_grove",
+    "min_delay": 12000,
+    "max_delay": 24000,
+    "replace_current_music": false
+  },
+  "particle": {
+    "options": {
+      "type": "dreamland_expansion:pollen_drift"
+    },
+    "probability": 0.003
+  },
+  "grass_color": 8960870
+}

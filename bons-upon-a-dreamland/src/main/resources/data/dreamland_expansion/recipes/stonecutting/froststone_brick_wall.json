@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "dreamland_expansion:froststone_bricks"
+  },
+  "result": "dreamland_expansion:froststone_brick_wall",
+  "count": 1
+}

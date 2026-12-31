@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "dreamland_expansion:weathered_bone_bricks"
+  },
+  "result": "dreamland_expansion:weathered_bone_brick_slab",
+  "count": 2
+}

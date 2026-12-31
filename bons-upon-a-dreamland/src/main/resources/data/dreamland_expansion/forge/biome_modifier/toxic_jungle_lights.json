@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_features",
+  "biomes": "dreamland:toxic_jungle",
+  "features": [
+    "dreamland_expansion:jungle_lights"
+  ],
+  "step": "top_layer_modification"
+}

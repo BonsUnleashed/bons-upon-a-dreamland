@@ -1,0 +1,102 @@
+{
+  "ambientocclusion": false,
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "cross": "dreamland_expansion:block/gold_lucid_fan",
+    "particle": "dreamland_expansion:block/gold_lucid_fan"
+  },
+  "elements": [
+    {
+      "from": [
+        -4.0,
+        0,
+        6
+      ],
+      "to": [
+        14.0,
+        16.0,
+        6
+      ],
+      "rotation": {
+        "origin": [
+          5,
+          8,
+          6
+        ],
+        "axis": "y",
+        "angle": 45
+      },
+      "shade": false,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#cross"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#cross"
+        }
+      },
+      "forge_data": {
+        "block_light": 14,
+        "sky_light": 14
+      }
+    },
+    {
+      "from": [
+        5,
+        0,
+        -3.0
+      ],
+      "to": [
+        5,
+        16.0,
+        15.0
+      ],
+      "rotation": {
+        "origin": [
+          5,
+          8,
+          6
+        ],
+        "axis": "y",
+        "angle": 45
+      },
+      "shade": false,
+      "faces": {
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#cross"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#cross"
+        }
+      },
+      "forge_data": {
+        "block_light": 14,
+        "sky_light": 14
+      }
+    }
+  ]
+}

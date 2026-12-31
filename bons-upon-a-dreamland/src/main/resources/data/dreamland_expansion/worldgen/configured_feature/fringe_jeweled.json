@@ -1,0 +1,14 @@
+{
+  "type": "dreamland_expansion:fringe",
+  "config": {
+    "kind": "jeweled",
+    "target": "dreamland:jeweled_forest",
+    "hosts": [
+      "minecraft:birch_forest",
+      "minecraft:old_growth_birch_forest",
+      "minecraft:flower_forest",
+      "minecraft:forest"
+    ],
+    "max_distance": 40
+  }
+}

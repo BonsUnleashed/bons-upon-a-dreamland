@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "dreamland:plum_birch_sapling"
+    },
+    {
+      "item": "dreamland_expansion:plum_petals"
+    }
+  ],
+  "result": {
+    "item": "dreamland_expansion:weeping_plum_sapling",
+    "count": 1
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/flower_pot_cross",
+  "textures": {
+    "plant": "dreamland:block/opaline_marigold"
+  },
+  "render_type": "minecraft:cutout"
+}

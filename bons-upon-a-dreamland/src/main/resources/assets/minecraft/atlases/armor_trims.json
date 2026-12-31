@@ -1,0 +1,22 @@
+{
+  "sources": [
+    {
+      "type": "dreamland_expansion:every_trim",
+      "textures": [
+        "dreamland_expansion:trims/models/armor/comb",
+        "dreamland_expansion:trims/models/armor/comb_leggings",
+        "dreamland_expansion:trims/models/armor/laurel",
+        "dreamland_expansion:trims/models/armor/laurel_leggings",
+        "dreamland_expansion:trims/models/armor/fossil",
+        "dreamland_expansion:trims/models/armor/fossil_leggings"
+      ],
+      "palette_key": "trims/color_palettes/trim_palette",
+      "permutations": {
+        "dlx_opal": "dreamland_expansion:trims/color_palettes/dlx_opal",
+        "dlx_kunzite": "dreamland_expansion:trims/color_palettes/dlx_kunzite",
+        "dlx_necrathene": "dreamland_expansion:trims/color_palettes/dlx_necrathene",
+        "dlx_pearl": "dreamland_expansion:trims/color_palettes/dlx_pearl"
+      }
+    }
+  ]
+}

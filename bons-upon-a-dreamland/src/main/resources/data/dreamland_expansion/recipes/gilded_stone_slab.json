@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "dreamland_expansion:gilded_stone"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:gilded_stone_slab",
+    "count": 6
+  }
+}

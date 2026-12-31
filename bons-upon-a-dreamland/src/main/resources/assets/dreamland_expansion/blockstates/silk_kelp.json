@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "tip=false": {
+      "model": "dreamland_expansion:block/silk_kelp"
+    },
+    "tip=true": {
+      "model": "dreamland_expansion:block/silk_kelp_tip"
+    }
+  }
+}

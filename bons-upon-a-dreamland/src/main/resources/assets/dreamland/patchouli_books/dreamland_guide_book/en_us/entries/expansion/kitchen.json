@@ -1,0 +1,12 @@
+{
+  "name": "A Dreamland Kitchen",
+  "icon": "dreamland_expansion:plum_compote",
+  "category": "dreamland:expansion",
+  "sortnum": 12,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Plums, plum compote, golden cap risotto, spore puff stew (it clears Decay), jelly mead and plum wine. With Farmer's Delight they are cooked in the cooking pot."
+    }
+  ]
+}

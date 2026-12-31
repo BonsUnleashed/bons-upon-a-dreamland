@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/crop",
+  "textures": {
+    "crop": "dreamland_expansion:block/cave_carrots_stage3"
+  },
+  "render_type": "minecraft:cutout"
+}

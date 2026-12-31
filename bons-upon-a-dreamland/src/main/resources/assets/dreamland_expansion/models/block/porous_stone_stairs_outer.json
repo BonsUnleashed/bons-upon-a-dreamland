@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "dreamland:block/porous_stone",
+    "top": "dreamland:block/porous_stone",
+    "side": "dreamland:block/porous_stone"
+  }
+}

@@ -1,0 +1,114 @@
+{
+ "scale": 1.0,
+ "translucent": false,
+ "glow": true,
+ "variants": 3,
+ "walk_speed": 1.5213,
+ "run_speed": 5.7875,
+ "lids": [
+  "lid_left",
+  "lid_right"
+ ],
+ "chains": [
+  {
+   "bones": [
+    "ruff_1",
+    "ruff_2"
+   ],
+   "axis": "z",
+   "drag": -0.45
+  },
+  {
+   "bones": [
+    "ruff_right"
+   ],
+   "axis": "z",
+   "drag": -0.2
+  },
+  {
+   "bones": [
+    "ruff_left"
+   ],
+   "axis": "z",
+   "drag": -0.2
+  },
+  {
+   "bones": [
+    "beard"
+   ],
+   "axis": "z",
+   "drag": -0.3
+  },
+  {
+   "bones": [
+    "tail_1",
+    "tail_2"
+   ],
+   "axis": "z",
+   "drag": 0.6
+  }
+ ],
+ "seats": [],
+ "clips": {
+  "death": 2.6,
+  "graze": 6.0,
+  "hurt": 0.45,
+  "idle": 8.0,
+  "idle_alert": 4.0,
+  "idle_quirk": 3.6,
+  "idle_rest": 8.0,
+  "run": 0.68,
+  "special": 3.6,
+  "walk": 1.25
+ },
+ "breath": {
+  "rate": 14,
+  "bones": [
+   {
+    "bone": "torso",
+    "pos": [
+     0,
+     0.25,
+     0
+    ],
+    "rot": [
+     -0.4,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": "neck_1",
+    "rot": [
+     0.9,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": "ruff_1",
+    "rot": [
+     1.0,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": "ruff_right",
+    "rot": [
+     0,
+     0,
+     -1.2
+    ]
+   },
+   {
+    "bone": "ruff_left",
+    "rot": [
+     0,
+     0,
+     1.2
+    ]
+   }
+  ]
+ }
+}

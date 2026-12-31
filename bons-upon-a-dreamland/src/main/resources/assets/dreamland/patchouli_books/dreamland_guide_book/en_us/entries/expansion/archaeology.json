@@ -1,0 +1,17 @@
+{
+  "name": "Tar Pit Archaeology",
+  "icon": "dreamland_expansion:suspicious_tar_mud",
+  "category": "dreamland:expansion",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Where bones break the surface of the $(5)Tar Deltas$(), brush the suspicious tar mud: fossils, necrathene, opal, Ancient Eggs and pottery sherds with Dreamland pictures."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "dreamland_expansion:spore_pottery_sherd",
+      "text": "Three sherds: the spore puff, the larva and the opal shell."
+    }
+  ]
+}

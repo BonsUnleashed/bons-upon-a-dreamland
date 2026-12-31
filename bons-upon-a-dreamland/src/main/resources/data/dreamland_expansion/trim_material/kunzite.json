@@ -1,0 +1,9 @@
+{
+  "asset_name": "dlx_kunzite",
+  "description": {
+    "color": "#9469ff",
+    "translate": "trim_material.dreamland_expansion.kunzite"
+  },
+  "ingredient": "dreamland:kunzite_point",
+  "item_model_index": 0.02
+}

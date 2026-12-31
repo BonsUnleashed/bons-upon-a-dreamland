@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "item": "dreamland_expansion:spore_meter"
+    },
+    "title": {
+      "translate": "advancement.dreamland_expansion.read_spore_meter.title"
+    },
+    "description": {
+      "translate": "advancement.dreamland_expansion.read_spore_meter.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "a": {
+      "trigger": "dreamland_expansion:action",
+      "conditions": {
+        "action": "read_spore_meter"
+      }
+    }
+  },
+  "parent": "dreamland_expansion:purity_ward"
+}

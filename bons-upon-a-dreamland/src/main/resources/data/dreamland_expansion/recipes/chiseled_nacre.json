@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "S",
+    "S"
+  ],
+  "key": {
+    "S": {
+      "item": "dreamland_expansion:nacre_slab"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:chiseled_nacre",
+    "count": 1
+  }
+}

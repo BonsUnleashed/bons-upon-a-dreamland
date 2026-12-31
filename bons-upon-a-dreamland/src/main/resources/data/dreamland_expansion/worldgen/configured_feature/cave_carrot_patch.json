@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:vegetation_patch",
+  "config": {
+    "replaceable": "#dreamland_expansion:cave_soil_replaceable",
+    "ground_state": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "dreamland_expansion:cave_soil"
+      }
+    },
+    "vegetation_feature": {
+      "feature": {
+        "type": "minecraft:simple_block",
+        "config": {
+          "to_place": {
+            "type": "minecraft:simple_state_provider",
+            "state": {
+              "Name": "dreamland_expansion:cave_carrots",
+              "Properties": {
+                "age": "7"
+              }
+            }
+          }
+        }
+      },
+      "placement": []
+    },
+    "surface": "floor",
+    "depth": 1,
+    "extra_bottom_block_chance": 0.0,
+    "vertical_range": 5,
+    "vegetation_chance": 0.35,
+    "xz_radius": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 2,
+        "max_inclusive": 3
+      }
+    },
+    "extra_edge_column_chance": 0.3
+  }
+}

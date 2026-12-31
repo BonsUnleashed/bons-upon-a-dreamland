@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "dreamland_expansion:block/banded_drought_stone",
+    "end": "dreamland_expansion:block/banded_drought_stone_top"
+  }
+}

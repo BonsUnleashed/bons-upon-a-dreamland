@@ -1,0 +1,18 @@
+{
+  "type": "dreamland_expansion:landmark",
+  "biomes": "#dreamland_expansion:has_structure/hive_heart",
+  "step": "underground_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "templates": [
+    {
+      "template": "dreamland_expansion:landmarks/hive_heart",
+      "weight": 1
+    }
+  ],
+  "placement": "cave",
+  "sink": 0,
+  "max_slope": 5,
+  "min_y": -40,
+  "max_y": 30
+}

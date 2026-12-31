@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "dreamland:block/flowering_grass"
+      },
+      {
+        "model": "dreamland:block/flowering_grass",
+        "y": 90
+      },
+      {
+        "model": "dreamland:block/flowering_grass",
+        "y": 180
+      },
+      {
+        "model": "dreamland:block/flowering_grass",
+        "y": 270
+      }
+    ]
+  }
+}

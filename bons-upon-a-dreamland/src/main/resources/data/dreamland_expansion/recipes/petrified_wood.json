@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "LL",
+    "LL"
+  ],
+  "key": {
+    "L": {
+      "item": "dreamland_expansion:petrified_log"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:petrified_wood",
+    "count": 3
+  }
+}

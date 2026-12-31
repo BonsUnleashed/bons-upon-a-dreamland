@@ -1,0 +1,92 @@
+{
+ "scale": 1.0,
+ "translucent": false,
+ "glow": true,
+ "variants": 3,
+ "walk_speed": 1.8065,
+ "run_speed": 5.0167,
+ "lids": [
+  "lid_left",
+  "lid_right",
+  "lid_left2",
+  "lid_right2"
+ ],
+ "chains": [
+  {
+   "bones": [
+    "stalk_1",
+    "stalk_2"
+   ],
+   "axis": "z",
+   "drag": 0.55
+  },
+  {
+   "bones": [
+    "tail_1",
+    "tail_2"
+   ],
+   "axis": "y",
+   "drag": 0.5
+  },
+  {
+   "bones": [
+    "moss_1",
+    "moss_2",
+    "moss_3",
+    "moss_4"
+   ],
+   "axis": "z",
+   "drag": 0.9
+  },
+  {
+   "bones": [
+    "plume_right",
+    "plume_left"
+   ],
+   "axis": "y",
+   "drag": 0.4
+  }
+ ],
+ "seats": [],
+ "clips": {
+  "browse": 6.0,
+  "death": 2.6,
+  "hurt": 0.45,
+  "idle": 8.0,
+  "idle_alert": 4.0,
+  "idle_quirk": 4.6,
+  "idle_rest": 8.0,
+  "run": 1.3,
+  "special": 3.0,
+  "walk": 2.5
+ },
+ "breath": {
+  "rate": 10,
+  "bones": [
+   {
+    "bone": "leaf_right",
+    "rot": [
+     0,
+     0,
+     -1.8
+    ]
+   },
+   {
+    "bone": "leaf_left",
+    "rot": [
+     0,
+     0,
+     1.8
+    ]
+   },
+   {
+    "bone": "neck_2",
+    "rot": [
+     1.2,
+     0,
+     0
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "dreamland:block/petrified_log",
+    "end": "dreamland_expansion:block/petrified_log_top"
+  }
+}

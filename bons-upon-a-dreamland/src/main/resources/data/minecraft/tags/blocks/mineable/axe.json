@@ -1,0 +1,31 @@
+{
+  "replace": false,
+  "values": [
+    "dreamland_expansion:avarishroom",
+    "dreamland_expansion:mold_wood_sign",
+    "dreamland_expansion:mold_wood_wall_sign",
+    "dreamland_expansion:mold_wood_hanging_sign",
+    "dreamland_expansion:mold_wood_wall_hanging_sign",
+    "dreamland_expansion:plum_birch_sign",
+    "dreamland_expansion:plum_birch_wall_sign",
+    "dreamland_expansion:plum_birch_hanging_sign",
+    "dreamland_expansion:plum_birch_wall_hanging_sign",
+    "dreamland_expansion:tar_bark_sign",
+    "dreamland_expansion:tar_bark_wall_sign",
+    "dreamland_expansion:tar_bark_hanging_sign",
+    "dreamland_expansion:tar_bark_wall_hanging_sign",
+    "dreamland_expansion:mold_shelf",
+    "dreamland_expansion:lantern_pod",
+    "dreamland_expansion:gilded_log",
+    "dreamland_expansion:gilded_planks",
+    "dreamland_expansion:gilded_stairs",
+    "dreamland_expansion:gilded_slab",
+    "dreamland_expansion:gilded_fence",
+    "dreamland_expansion:gilded_fence_gate",
+    "dreamland_expansion:gilded_door",
+    "dreamland_expansion:gilded_trapdoor",
+    "dreamland_expansion:gilded_pressure_plate",
+    "dreamland_expansion:gilded_button",
+    "dreamland_expansion:telescope"
+  ]
+}

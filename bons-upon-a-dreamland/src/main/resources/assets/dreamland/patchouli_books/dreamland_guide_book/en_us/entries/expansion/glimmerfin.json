@@ -1,0 +1,17 @@
+{
+  "name": "Glimmerfins",
+  "icon": "dreamland_expansion:glimmerfin",
+  "category": "dreamland:expansion",
+  "sortnum": 47,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Small fish with a stripe of light along the side, in three colours like the corals. They keep together. A bucket of water holds one."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "dreamland_expansion:silk_roll",
+      "text": "Two ribbons of silk kelp, a cooked Glimmerfin, bread: breath for a minute under water."
+    }
+  ]
+}

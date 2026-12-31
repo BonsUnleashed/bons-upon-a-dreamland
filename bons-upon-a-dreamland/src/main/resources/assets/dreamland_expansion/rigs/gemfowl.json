@@ -1,0 +1,73 @@
+{
+ "scale": 0.5,
+ "translucent": false,
+ "glow": true,
+ "variants": 3,
+ "walk_speed": 1.3258,
+ "run_speed": 3.6892,
+ "lids": [
+  "lid_right",
+  "lid_left"
+ ],
+ "chains": [
+  {
+   "bones": [
+    "train"
+   ],
+   "axis": "y",
+   "drag": 0.55
+  },
+  {
+   "bones": [
+    "tail"
+   ],
+   "axis": "y",
+   "drag": 0.3
+  }
+ ],
+ "seats": [],
+ "clips": {
+  "death": 2.6,
+  "flap": 0.7,
+  "hurt": 0.45,
+  "idle": 8.0,
+  "idle_alert": 4.0,
+  "idle_quirk": 3.8,
+  "idle_rest": 7.0,
+  "peck": 3.5,
+  "run": 0.4,
+  "special": 5.0,
+  "walk": 0.55
+ },
+ "breath": {
+  "rate": 26,
+  "bones": [
+   {
+    "bone": "body",
+    "rot": [
+     0,
+     0,
+     0
+    ],
+    "pos": [
+     0,
+     0.12,
+     0
+    ]
+   },
+   {
+    "bone": "neck_1",
+    "rot": [
+     0.9,
+     0,
+     0
+    ],
+    "pos": [
+     0,
+     0,
+     0
+    ]
+   }
+  ]
+ }
+}

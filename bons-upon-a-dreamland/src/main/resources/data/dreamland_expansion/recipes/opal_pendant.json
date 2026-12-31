@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SNS",
+    " S ",
+    " P "
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:string"
+    },
+    "N": {
+      "item": "minecraft:gold_nugget"
+    },
+    "P": {
+      "item": "dreamland:precious_opal"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:opal_pendant",
+    "count": 1
+  }
+}

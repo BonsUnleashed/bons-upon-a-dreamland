@@ -1,0 +1,21 @@
+{
+  "type": "create:milling",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "ingredients": [
+    {
+      "item": "dreamland:small_golden_cap"
+    }
+  ],
+  "processingTime": 100,
+  "results": [
+    {
+      "item": "dreamland:golden_flour",
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "dreamland_expansion:block/nacre_pillar"
+    },
+    "axis=z": {
+      "model": "dreamland_expansion:block/nacre_pillar_horizontal",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "dreamland_expansion:block/nacre_pillar_horizontal",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

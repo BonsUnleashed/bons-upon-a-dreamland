@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "dreamland_expansion:block/golden_guard"
+    },
+    "facing=east": {
+      "model": "dreamland_expansion:block/golden_guard",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "dreamland_expansion:block/golden_guard",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "dreamland_expansion:block/golden_guard",
+      "y": 270
+    }
+  }
+}

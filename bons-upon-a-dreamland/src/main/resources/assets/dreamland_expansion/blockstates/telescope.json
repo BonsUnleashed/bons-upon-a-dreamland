@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "dreamland_expansion:block/telescope"
+    },
+    "facing=east": {
+      "model": "dreamland_expansion:block/telescope",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "dreamland_expansion:block/telescope",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "dreamland_expansion:block/telescope",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "B  ",
+    "BB ",
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "dreamland:porous_stone"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:porous_stone_stairs",
+    "count": 4
+  }
+}

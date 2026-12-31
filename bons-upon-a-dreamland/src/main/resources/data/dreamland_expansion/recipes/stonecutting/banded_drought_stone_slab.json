@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "dreamland_expansion:banded_drought_stone"
+  },
+  "result": "dreamland_expansion:banded_drought_stone_slab",
+  "count": 2
+}

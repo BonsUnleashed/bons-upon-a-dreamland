@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "dreamland_expansion:froststone",
+    "dreamland_expansion:permafrost",
+    "dreamland_expansion:frost",
+    "dreamland_expansion:dawn_ice",
+    "dreamland_expansion:pearl_silt"
+  ]
+}

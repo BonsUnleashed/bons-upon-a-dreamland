@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "LL"
+  ],
+  "key": {
+    "L": {
+      "item": "dreamland_expansion:blossoming_plum_leaves"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:plum_petals",
+    "count": 12
+  }
+}

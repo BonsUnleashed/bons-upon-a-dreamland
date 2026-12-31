@@ -1,0 +1,18 @@
+{
+  "type": "dreamland_expansion:landmark",
+  "biomes": "#dreamland_expansion:has_structure/gilded_vault",
+  "step": "underground_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "templates": [
+    {
+      "template": "dreamland_expansion:landmarks/gilded_vault",
+      "weight": 1
+    }
+  ],
+  "placement": "cave",
+  "sink": 0,
+  "max_slope": 5,
+  "min_y": -50,
+  "max_y": 20
+}

@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "dreamland_expansion:cave_soil",
+    "dreamland_expansion:deep_soil",
+    "dreamland_expansion:suspicious_tar_mud",
+    "dreamland_expansion:ancient_nest",
+    "dreamland_expansion:packed_tar_mud_stairs",
+    "dreamland_expansion:packed_tar_mud_slab",
+    "dreamland_expansion:packed_tar_mud_wall",
+    "dreamland_expansion:frost",
+    "dreamland_expansion:pearl_silt"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "dreamland_expansion:petrified_planks"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:petrified_plank_slab",
+    "count": 6
+  }
+}

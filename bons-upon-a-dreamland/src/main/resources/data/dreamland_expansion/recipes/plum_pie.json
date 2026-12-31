@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "dreamland_expansion:plum"
+    },
+    {
+      "item": "dreamland_expansion:plum"
+    },
+    {
+      "item": "dreamland_expansion:plum"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:egg"
+    }
+  ],
+  "result": {
+    "item": "dreamland_expansion:plum_pie",
+    "count": 1
+  }
+}

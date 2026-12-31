@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "dreamland_expansion:dawn_ice"
+  },
+  "result": "dreamland_expansion:dawn_ice_bricks",
+  "count": 1
+}

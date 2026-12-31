@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "S",
+    "S"
+  ],
+  "key": {
+    "S": {
+      "item": "dreamland_expansion:froststone_bricks"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:froststone_pillar",
+    "count": 2
+  }
+}

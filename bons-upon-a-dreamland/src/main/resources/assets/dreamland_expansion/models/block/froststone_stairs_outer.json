@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "dreamland_expansion:block/froststone",
+    "top": "dreamland_expansion:block/froststone",
+    "side": "dreamland_expansion:block/froststone"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Opal Shells, again",
+  "icon": "dreamland:spawn_egg_opal_shell",
+  "category": "dreamland:expansion",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Opal Shells graze on opal clusters; a full graze grows back one of the opals on their shell. Shears still cut whole opals."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "dreamland_expansion:opal_flake",
+      "text": "A brush takes opal flakes off the shell without hurting it, every few minutes. Four flakes press into an opal."
+    }
+  ]
+}

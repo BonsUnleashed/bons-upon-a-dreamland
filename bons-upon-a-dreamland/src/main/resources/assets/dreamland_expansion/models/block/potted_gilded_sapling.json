@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/flower_pot_cross",
+  "textures": {
+    "plant": "dreamland_expansion:block/gilded_sapling"
+  },
+  "render_type": "minecraft:cutout"
+}

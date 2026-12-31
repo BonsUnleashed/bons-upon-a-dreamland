@@ -1,0 +1,11 @@
+{
+  "type": "dreamland_expansion:fringe",
+  "config": {
+    "kind": "tar",
+    "target": "dreamland:tar_deltas",
+    "hosts": [
+      "minecraft:desert"
+    ],
+    "max_distance": 40
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "dreamland_expansion:fringe",
+  "config": {
+    "kind": "toxic",
+    "target": "dreamland:toxic_jungle",
+    "hosts": "#minecraft:is_jungle",
+    "max_distance": 40
+  }
+}

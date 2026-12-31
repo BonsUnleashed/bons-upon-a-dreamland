@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "dreamland_expansion:block/gilded_kunzite_brick_slab"
+    },
+    "type=top": {
+      "model": "dreamland_expansion:block/gilded_kunzite_brick_slab_top"
+    },
+    "type=double": {
+      "model": "dreamland_expansion:block/gilded_kunzite_bricks"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "J",
+    "J",
+    "J"
+  ],
+  "key": {
+    "J": {
+      "item": "dreamland:hive_jelly"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:jelly_curtain",
+    "count": 4
+  }
+}

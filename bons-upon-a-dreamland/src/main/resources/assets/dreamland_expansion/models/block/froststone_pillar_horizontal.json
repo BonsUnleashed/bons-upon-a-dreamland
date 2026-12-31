@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "side": "dreamland_expansion:block/froststone_pillar",
+    "end": "dreamland_expansion:block/froststone_pillar_top"
+  }
+}

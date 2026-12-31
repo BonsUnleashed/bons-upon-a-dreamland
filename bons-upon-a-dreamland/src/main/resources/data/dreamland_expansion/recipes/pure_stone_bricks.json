@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BB",
+    "BB"
+  ],
+  "key": {
+    "B": {
+      "item": "dreamland:pure_stone"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:pure_stone_bricks",
+    "count": 4
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "dreamland_expansion:plum_petals"
+    },
+    {
+      "item": "dreamland_expansion:plum_petals"
+    },
+    {
+      "item": "dreamland_expansion:plum_petals"
+    },
+    {
+      "item": "dreamland_expansion:plum_petals"
+    }
+  ],
+  "result": {
+    "item": "minecraft:pink_dye",
+    "count": 1
+  }
+}

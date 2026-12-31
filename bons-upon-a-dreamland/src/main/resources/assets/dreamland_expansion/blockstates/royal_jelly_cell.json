@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "filled=true": {
+      "model": "dreamland_expansion:block/royal_jelly_cell"
+    },
+    "filled=false": {
+      "model": "dreamland_expansion:block/royal_jelly_cell_empty"
+    }
+  }
+}

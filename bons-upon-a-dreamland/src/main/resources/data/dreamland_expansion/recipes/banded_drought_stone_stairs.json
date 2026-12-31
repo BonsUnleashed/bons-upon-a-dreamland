@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "B  ",
+    "BB ",
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "dreamland_expansion:banded_drought_stone"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:banded_drought_stone_stairs",
+    "count": 4
+  }
+}

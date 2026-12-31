@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "item": "dreamland_expansion:royal_jelly"
+    },
+    "title": {
+      "translate": "advancement.dreamland_expansion.bottle_royal_jelly.title"
+    },
+    "description": {
+      "translate": "advancement.dreamland_expansion.bottle_royal_jelly.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "a": {
+      "trigger": "dreamland_expansion:action",
+      "conditions": {
+        "action": "bottle_royal_jelly"
+      }
+    }
+  },
+  "parent": "dreamland_expansion:use_smoker"
+}

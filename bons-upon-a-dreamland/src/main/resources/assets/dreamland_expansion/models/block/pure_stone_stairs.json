@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "dreamland:block/pure_stone",
+    "top": "dreamland:block/pure_stone",
+    "side": "dreamland:block/pure_stone"
+  }
+}

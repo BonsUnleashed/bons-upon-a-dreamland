@@ -1,0 +1,20 @@
+{
+  "name": "The Golden Court",
+  "icon": "dreamland_expansion:golden_guard",
+  "category": "dreamland:expansion",
+  "sortnum": 23,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A king of the Midas Caves was granted one wish. His guests are still at the feast."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The $(5)Gilt Lions$() at his feet look like statues. They are statues, until somebody comes close. They never strike first; do not strike them either. A gold ingot mends them."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(5)Gilded stone$() is what it says: gold leaf, on stone."
+    }
+  ]
+}

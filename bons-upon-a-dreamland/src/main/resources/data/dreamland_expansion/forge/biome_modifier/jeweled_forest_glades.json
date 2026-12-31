@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_features",
+  "biomes": "dreamland:jeweled_forest",
+  "features": [
+    "dreamland_expansion:weeping_plum"
+  ],
+  "step": "vegetal_decoration"
+}

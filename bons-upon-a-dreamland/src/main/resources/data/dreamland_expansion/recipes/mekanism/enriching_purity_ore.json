@@ -1,0 +1,18 @@
+{
+  "type": "mekanism:enriching",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "input": {
+    "ingredient": {
+      "item": "dreamland:purity_ore"
+    }
+  },
+  "output": {
+    "item": "dreamland:crystalized_purity",
+    "count": 2
+  }
+}

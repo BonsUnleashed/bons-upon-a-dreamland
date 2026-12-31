@@ -1,0 +1,7 @@
+{
+  "asset_id": "dreamland_expansion:comb",
+  "description": {
+    "translate": "trim_pattern.dreamland_expansion.comb"
+  },
+  "template_item": "dreamland_expansion:comb_armor_trim_smithing_template"
+}

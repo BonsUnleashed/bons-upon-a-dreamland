@@ -1,0 +1,17 @@
+{
+  "type": "dreamland_expansion:landmark",
+  "biomes": "#dreamland_expansion:has_structure/dawn_watch",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "beard_thin",
+  "templates": [
+    {
+      "template": "dreamland_expansion:landmarks/dawn_watch",
+      "weight": 1
+    }
+  ],
+  "placement": "surface",
+  "sink": 1,
+  "max_slope": 3,
+  "foundation": "dreamland_expansion:froststone"
+}

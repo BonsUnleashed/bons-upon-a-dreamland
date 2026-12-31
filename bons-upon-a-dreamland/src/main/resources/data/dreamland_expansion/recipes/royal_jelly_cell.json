@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "HJH",
+    "JRJ",
+    "HJH"
+  ],
+  "key": {
+    "H": {
+      "item": "dreamland:hive_block"
+    },
+    "J": {
+      "item": "dreamland:hive_jelly"
+    },
+    "R": {
+      "item": "dreamland_expansion:royal_jelly"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:royal_jelly_cell",
+    "count": 1
+  }
+}

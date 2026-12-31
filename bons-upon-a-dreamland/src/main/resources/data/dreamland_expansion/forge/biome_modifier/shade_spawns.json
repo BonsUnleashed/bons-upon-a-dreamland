@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "dreamland:toxic_jungle",
+  "spawners": {
+    "type": "dreamland_expansion:shade",
+    "weight": 60,
+    "minCount": 1,
+    "maxCount": 3
+  }
+}

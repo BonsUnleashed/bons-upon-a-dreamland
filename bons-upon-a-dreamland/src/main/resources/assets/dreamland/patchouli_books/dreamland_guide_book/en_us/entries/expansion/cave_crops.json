@@ -1,0 +1,13 @@
+{
+  "name": "Cave Crops",
+  "icon": "dreamland_expansion:cave_carrot",
+  "category": "dreamland:expansion",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "dreamland_expansion:cave_carrot",
+      "text": "Found in patches in the Hive and the Midas Caves. Plant on $(5)cave soil$() or $(5)deep soil$(); they grow only in the dark, faster on deep soil. Eating one sharpens the eyes for a while."
+    }
+  ]
+}

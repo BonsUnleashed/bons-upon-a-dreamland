@@ -1,0 +1,17 @@
+{
+  "type": "dreamland_expansion:landmark",
+  "biomes": "#dreamland_expansion:has_structure/breathers_camp",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "beard_thin",
+  "templates": [
+    {
+      "template": "dreamland_expansion:landmarks/breathers_camp",
+      "weight": 1
+    }
+  ],
+  "placement": "surface",
+  "sink": 1,
+  "max_slope": 5,
+  "foundation": "dreamland:toxic_dirt"
+}

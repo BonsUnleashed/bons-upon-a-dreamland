@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/flower_pot_cross",
+  "textures": {
+    "plant": "dreamland_expansion:block/teal_lucid_fan"
+  },
+  "render_type": "minecraft:cutout"
+}

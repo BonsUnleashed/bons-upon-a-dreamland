@@ -1,0 +1,32 @@
+{
+  "type": "create:crushing",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "ingredients": [
+    {
+      "item": "dreamland:necrathene_ore"
+    }
+  ],
+  "processingTime": 400,
+  "results": [
+    {
+      "item": "dreamland:raw_necrathene"
+    },
+    {
+      "item": "dreamland:raw_necrathene",
+      "chance": 0.5
+    },
+    {
+      "item": "dreamland_expansion:necrathene_nugget",
+      "chance": 0.5
+    },
+    {
+      "item": "create:experience_nugget",
+      "chance": 0.75
+    }
+  ]
+}

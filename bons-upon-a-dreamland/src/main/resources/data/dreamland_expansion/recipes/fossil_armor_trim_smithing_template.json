@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#S#",
+    "#C#",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:diamond"
+    },
+    "S": {
+      "item": "dreamland_expansion:fossil_armor_trim_smithing_template"
+    },
+    "C": {
+      "item": "dreamland_expansion:weathered_bone"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:fossil_armor_trim_smithing_template",
+    "count": 2
+  }
+}

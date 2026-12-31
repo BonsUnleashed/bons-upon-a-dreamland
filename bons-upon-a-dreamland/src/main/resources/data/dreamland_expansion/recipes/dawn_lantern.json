@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "NNN",
+    "NDN",
+    "NNN"
+  ],
+  "key": {
+    "N": {
+      "item": "minecraft:iron_nugget"
+    },
+    "D": {
+      "item": "dreamland_expansion:dawn_ice"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:dawn_lantern",
+    "count": 1
+  }
+}

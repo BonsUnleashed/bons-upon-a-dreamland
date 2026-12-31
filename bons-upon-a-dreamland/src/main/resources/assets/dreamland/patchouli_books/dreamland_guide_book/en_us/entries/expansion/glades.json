@@ -1,0 +1,17 @@
+{
+  "name": "Blossom Glades",
+  "icon": "dreamland_expansion:blossoming_plum_leaves",
+  "category": "dreamland:expansion",
+  "sortnum": 17,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "In some parts of the Jeweled Forest the plum birches weep: low crowns, strands of blossom to the ground, petals everywhere. $(5)Glasswings$() gather there."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "dreamland_expansion:gem_feather",
+      "text": "$(5)Gemfowl$() drop a feather now and then; there is no need to hunt them. The cocks spread their trains when somebody is watching. Good for arrows, or for a hat."
+    }
+  ]
+}

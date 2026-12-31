@@ -1,0 +1,7 @@
+{
+  "asset_id": "dreamland_expansion:laurel",
+  "description": {
+    "translate": "trim_pattern.dreamland_expansion.laurel"
+  },
+  "template_item": "dreamland_expansion:laurel_armor_trim_smithing_template"
+}

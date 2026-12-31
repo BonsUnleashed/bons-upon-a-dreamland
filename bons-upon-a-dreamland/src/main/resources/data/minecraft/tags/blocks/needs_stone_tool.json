@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "dreamland_expansion:hive_stairs",
+    "dreamland_expansion:hive_slab",
+    "dreamland_expansion:hive_wall",
+    "dreamland_expansion:hive_tile_stairs",
+    "dreamland_expansion:hive_tile_slab",
+    "dreamland_expansion:hive_tile_wall",
+    "dreamland_expansion:hive_tiles",
+    "dreamland_expansion:royal_jelly_cell",
+    "dreamland_expansion:brood_cell",
+    "dreamland_expansion:hive_wax",
+    "dreamland_expansion:hive_wax_stairs",
+    "dreamland_expansion:hive_wax_slab",
+    "dreamland_expansion:hive_wax_wall"
+  ]
+}

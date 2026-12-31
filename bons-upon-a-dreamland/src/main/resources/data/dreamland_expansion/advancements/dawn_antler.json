@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "dreamland_expansion:dawn_antler"
+    },
+    "title": {
+      "translate": "advancement.dreamland_expansion.dawn_antler.title"
+    },
+    "description": {
+      "translate": "advancement.dreamland_expansion.dawn_antler.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "have": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "dreamland_expansion:dawn_antler"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "dreamland_expansion:new_dreams"
+}

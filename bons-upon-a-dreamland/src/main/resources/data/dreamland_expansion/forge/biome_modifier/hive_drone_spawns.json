@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "dreamland:hive",
+  "spawners": {
+    "type": "dreamland_expansion:hive_drone",
+    "weight": 30,
+    "minCount": 2,
+    "maxCount": 4
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "feature": "dreamland_expansion:spore_vents",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 9
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "MOTION_BLOCKING_NO_LEAVES"
+    },
+    {
+      "type": "dreamland_expansion:avoid_structures",
+      "margin": 16
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

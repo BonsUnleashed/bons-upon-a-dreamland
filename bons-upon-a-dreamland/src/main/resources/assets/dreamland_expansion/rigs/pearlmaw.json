@@ -1,0 +1,65 @@
+{
+ "scale": 1.0,
+ "translucent": false,
+ "glow": true,
+ "variants": 3,
+ "walk_speed": 0.0,
+ "run_speed": 0.0,
+ "lids": [
+  "lid_left",
+  "lid_right"
+ ],
+ "chains": [
+  {
+   "bones": [
+    "anemone",
+    "anemone_1"
+   ],
+   "axis": "z",
+   "drag": 0.5
+  }
+ ],
+ "seats": [],
+ "clips": {
+  "closed": 6.0,
+  "death": 2.5,
+  "hurt": 0.45,
+  "idle": 8.0,
+  "idle_alert": 4.0,
+  "idle_quirk": 4.6,
+  "open": 2.2,
+  "shut": 0.35,
+  "special": 2.4
+ },
+ "breath": {
+  "rate": 8,
+  "bones": [
+   {
+    "bone": "shell_top",
+    "rot": [
+     0.8,
+     0,
+     0
+    ],
+    "pos": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "bone": "flesh",
+    "rot": [
+     0,
+     0,
+     0
+    ],
+    "pos": [
+     0,
+     0.2,
+     0
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "dreamland_expansion:biome_effects",
+  "biomes": "dreamland:hive",
+  "ambient_loop": "dreamland_expansion:ambient.hive.loop",
+  "additions": {
+    "sound": "dreamland_expansion:ambient.hive.additions",
+    "tick_chance": 0.012
+  },
+  "mood": {
+    "sound": "dreamland_expansion:ambient.hive.mood",
+    "tick_delay": 6000,
+    "block_search_extent": 8,
+    "offset": 2.0
+  },
+  "music": {
+    "sound": "minecraft:music.overworld.dripstone_caves",
+    "min_delay": 12000,
+    "max_delay": 24000,
+    "replace_current_music": false
+  },
+  "particle": {
+    "options": {
+      "type": "dreamland_expansion:hive_dust"
+    },
+    "probability": 0.003
+  }
+}

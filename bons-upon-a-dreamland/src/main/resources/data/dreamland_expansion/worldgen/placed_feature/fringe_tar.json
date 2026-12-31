@@ -1,0 +1,9 @@
+{
+  "feature": "dreamland_expansion:fringe_tar",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 1
+    }
+  ]
+}

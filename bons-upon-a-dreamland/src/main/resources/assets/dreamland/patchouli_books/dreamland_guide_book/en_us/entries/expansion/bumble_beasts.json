@@ -1,0 +1,16 @@
+{
+  "name": "Bumble Beasts, again",
+  "icon": "dreamland:spawn_egg_bumble_beast",
+  "category": "dreamland:expansion",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A calm Bumble Beast can be won over with honey bottles. A tame one follows you, defends you, and stays put when you crouch and use an empty hand on it."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Bumble Beasts pollinate plum birches: some of the leaves come into fruit. Bone meal does the same. Pick the $(5)plums$() by using the leaves. They also nudge the crops they pass."
+    }
+  ]
+}

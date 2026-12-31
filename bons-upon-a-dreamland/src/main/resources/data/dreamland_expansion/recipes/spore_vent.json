@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " P ",
+    "PSP",
+    " P "
+  ],
+  "key": {
+    "P": {
+      "item": "dreamland:porous_stone"
+    },
+    "S": {
+      "item": "dreamland_expansion:spore_sac"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:spore_vent",
+    "count": 1
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/flower_pot_cross",
+  "textures": {
+    "plant": "dreamland_expansion:block/lucid_anemone"
+  },
+  "render_type": "minecraft:cutout"
+}

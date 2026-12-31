@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GKG",
+    "GKG"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "K": {
+      "item": "dreamland:kunzite_point"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:kunzite_crystal",
+    "count": 4
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "feature": "dreamland_expansion:coral_tree",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 2
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "OCEAN_FLOOR"
+    },
+    {
+      "type": "dreamland_expansion:avoid_structures",
+      "margin": 8
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": {
+    "item": "dreamland_expansion:cave_carrot"
+  },
+  "result": "dreamland_expansion:roast_cave_carrot",
+  "experience": 0.35,
+  "cookingtime": 200
+}

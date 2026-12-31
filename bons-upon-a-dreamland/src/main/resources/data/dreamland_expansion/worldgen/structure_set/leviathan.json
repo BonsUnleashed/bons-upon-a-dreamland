@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "dreamland_expansion:leviathan",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 54,
+    "separation": 21,
+    "salt": 71512313,
+    "exclusion_zone": {
+      "other_set": "minecraft:villages",
+      "chunk_count": 5
+    }
+  }
+}

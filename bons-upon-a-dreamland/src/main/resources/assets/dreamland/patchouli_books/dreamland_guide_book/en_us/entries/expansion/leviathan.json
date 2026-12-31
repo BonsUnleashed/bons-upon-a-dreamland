@@ -1,0 +1,16 @@
+{
+  "name": "The Leviathan",
+  "icon": "dreamland_expansion:weathered_bone",
+  "category": "dreamland:expansion",
+  "sortnum": 19,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Whatever it was, it sank here long before the tar. Its ribs stand out of the ground like the nave of a church; you can walk the whole length of it, tail to skull."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The $(5)hoodoos$() round about are what is left of the ground it lay in: banded stone under caps of dried tar."
+    }
+  ]
+}

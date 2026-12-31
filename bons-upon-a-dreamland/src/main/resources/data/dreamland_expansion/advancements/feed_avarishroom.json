@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "item": "dreamland_expansion:avarishroom"
+    },
+    "title": {
+      "translate": "advancement.dreamland_expansion.feed_avarishroom.title"
+    },
+    "description": {
+      "translate": "advancement.dreamland_expansion.feed_avarishroom.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "a": {
+      "trigger": "dreamland_expansion:action",
+      "conditions": {
+        "action": "feed_avarishroom"
+      }
+    }
+  },
+  "parent": "dreamland_expansion:root"
+}

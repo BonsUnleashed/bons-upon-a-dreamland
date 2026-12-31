@@ -1,0 +1,21 @@
+{
+  "name": "The Lucid Reef",
+  "icon": "dreamland_expansion:teal_lucid_coral",
+  "category": "dreamland:expansion",
+  "sortnum": 37,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A reef that somebody must have dreamed: corals like trees, shells big enough to swim into, ribbons of $(5)silk kelp$() that reach for the surface. It lights itself."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "dreamland_expansion:nacre",
+      "text": "Mother-of-pearl, from the great shells. It shimmers faintly even where no daylight comes, but it lights nothing. Stairs, slabs, walls and tiles can be made from it."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The corals and fans of this reef do not die in the air."
+    }
+  ]
+}

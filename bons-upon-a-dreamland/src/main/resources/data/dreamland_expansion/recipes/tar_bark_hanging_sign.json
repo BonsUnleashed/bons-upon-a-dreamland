@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "C C",
+    "LLL",
+    "LLL"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:chain"
+    },
+    "L": {
+      "item": "dreamland:tar_bark_stripped_log"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:tar_bark_hanging_sign",
+    "count": 6
+  }
+}

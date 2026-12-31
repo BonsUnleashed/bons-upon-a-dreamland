@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_features",
+  "biomes": "dreamland:toxic_jungle",
+  "features": [
+    "dreamland_expansion:spore_vents"
+  ],
+  "step": "local_modifications"
+}

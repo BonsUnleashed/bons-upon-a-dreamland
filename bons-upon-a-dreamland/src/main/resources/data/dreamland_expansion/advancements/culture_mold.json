@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "item": "dreamland_expansion:mold_culture"
+    },
+    "title": {
+      "translate": "advancement.dreamland_expansion.culture_mold.title"
+    },
+    "description": {
+      "translate": "advancement.dreamland_expansion.culture_mold.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "a": {
+      "trigger": "dreamland_expansion:action",
+      "conditions": {
+        "action": "culture_mold"
+      }
+    }
+  },
+  "parent": "dreamland_expansion:root"
+}

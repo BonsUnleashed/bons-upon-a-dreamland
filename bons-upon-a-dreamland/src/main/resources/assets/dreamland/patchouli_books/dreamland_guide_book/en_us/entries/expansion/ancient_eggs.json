@@ -1,0 +1,17 @@
+{
+  "name": "Ancient Eggs",
+  "icon": "dreamland:ancient_egg",
+  "category": "dreamland:expansion",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ancient Eggs turn up where the tar preserved them: brushed out of suspicious tar mud, or in the dig at the edge of the $(5)Tar Deltas$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "dreamland_expansion:ancient_nest",
+      "text": "Set an egg in an $(5)Ancient Nest$() and keep it warm with a lit campfire, fire, lava or magma within two blocks. After about ten minutes it hatches a young Opal Shell or Bumble Beast. A Bumble Beast hatchling is tame to whoever set the egg."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SS",
+    "SB"
+  ],
+  "key": {
+    "S": {
+      "item": "dreamland_expansion:cave_soil"
+    },
+    "B": {
+      "item": "minecraft:bone_block"
+    }
+  },
+  "result": {
+    "item": "dreamland_expansion:deep_soil",
+    "count": 4
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Spore Vents",
+  "icon": "dreamland_expansion:spore_vent",
+  "category": "dreamland:expansion",
+  "sortnum": 16,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Terraces of porous stone with a mouth on top. Every little while a vent takes a breath and blows a column of glowing spores that carries you upward, high enough to reach the branches; you come down gently. The mouth bubbles before it blows."
+    }
+  ]
+}
